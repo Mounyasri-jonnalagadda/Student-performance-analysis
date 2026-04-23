@@ -1,0 +1,14 @@
+Student Performance Analysis Report
+========================================
+Total Students: 395
+Grade Distribution:
+  Fail (<10): 130
+  Pass (10-15): 225
+  Good (16-20): 40
+
+Average G3 by Education Level:
+  Low: 9.301282051282051
+  Medium: 10.91891891891892
+  High: 11.3359375
+
+Report generated successfully.

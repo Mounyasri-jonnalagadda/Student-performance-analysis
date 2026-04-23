@@ -1,0 +1,6112 @@
+Data loaded successfully.
+
+=== Data Exploration ===
+First 10 rows:
+  school sex  age address famsize Pstatus  ...  Walc  health absences  G1  G2  G3
+0     GP   F   18       U     GT3       A  ...     1       3        6   5   6   6
+1     GP   F   17       U     GT3       T  ...     1       3        4   5   5   6
+2     GP   F   15       U     LE3       T  ...     3       3       10   7   8  10
+3     GP   F   15       U     GT3       T  ...     1       5        2  15  14  15
+4     GP   F   16       U     GT3       T  ...     2       5        4   6  10  10
+5     GP   M   16       U     LE3       T  ...     2       5       10  15  15  15
+6     GP   M   16       U     LE3       T  ...     1       3        0  12  12  11
+7     GP   F   17       U     GT3       A  ...     1       1        6   6   5   6
+8     GP   M   15       U     LE3       A  ...     1       1        0  16  18  19
+9     GP   M   15       U     GT3       T  ...     1       5        0  14  15  15
+
+[10 rows x 33 columns]
+
+Last 5 rows:
+    school sex  age address famsize Pstatus  ...  Walc  health absences  G1  G2  G3
+390     MS   M   20       U     LE3       A  ...     5       4       11   9   9   9
+391     MS   M   17       U     LE3       T  ...     4       2        3  14  16  16
+392     MS   M   21       R     GT3       T  ...     3       3        3  10   8   7
+393     MS   M   18       R     LE3       T  ...     4       5        0  11  12  10
+394     MS   M   19       U     LE3       T  ...     3       5        5   8   9   9
+
+[5 rows x 33 columns]
+
+DataFrame Info:
+<class 'pandas.DataFrame'>
+RangeIndex: 395 entries, 0 to 394
+Data columns (total 33 columns):
+ #   Column      Non-Null Count  Dtype
+---  ------      --------------  -----
+ 0   school      395 non-null    str  
+ 1   sex         395 non-null    str  
+ 2   age         395 non-null    int64
+ 3   address     395 non-null    str  
+ 4   famsize     395 non-null    str  
+ 5   Pstatus     395 non-null    str  
+ 6   Medu        395 non-null    int64
+ 7   Fedu        395 non-null    int64
+ 8   Mjob        395 non-null    str  
+ 9   Fjob        395 non-null    str  
+ 10  reason      395 non-null    str  
+ 11  guardian    395 non-null    str  
+ 12  traveltime  395 non-null    int64
+ 13  studytime   395 non-null    int64
+ 14  failures    395 non-null    int64
+ 15  schoolsup   395 non-null    str  
+ 16  famsup      395 non-null    str  
+ 17  paid        395 non-null    str  
+ 18  activities  395 non-null    str  
+ 19  nursery     395 non-null    str  
+ 20  higher      395 non-null    str  
+ 21  internet    395 non-null    str  
+ 22  romantic    395 non-null    str  
+ 23  famrel      395 non-null    int64
+ 24  freetime    395 non-null    int64
+ 25  goout       395 non-null    int64
+ 26  Dalc        395 non-null    int64
+ 27  Walc        395 non-null    int64
+ 28  health      395 non-null    int64
+ 29  absences    395 non-null    int64
+ 30  G1          395 non-null    int64
+ 31  G2          395 non-null    int64
+ 32  G3          395 non-null    int64
+dtypes: int64(16), str(17)
+memory usage: 102.0 KB
+None
+
+Rows where G3 < 10 or absences > 10:
+school             GP
+sex                 F
+age                18
+address             U
+famsize           GT3
+Pstatus             A
+Medu                4
+Fedu                4
+Mjob          at_home
+Fjob          teacher
+reason         course
+guardian       mother
+traveltime          2
+studytime           2
+failures            0
+schoolsup         yes
+famsup             no
+paid               no
+activities         no
+nursery           yes
+higher            yes
+internet           no
+romantic           no
+famrel              4
+freetime            3
+goout               4
+Dalc                1
+Walc                1
+health              3
+absences            6
+G1                  5
+G2                  6
+G3                  6
+Name: 0, dtype: object
+---
+school             GP
+sex                 F
+age                17
+address             U
+famsize           GT3
+Pstatus             T
+Medu                1
+Fedu                1
+Mjob          at_home
+Fjob            other
+reason         course
+guardian       father
+traveltime          1
+studytime           2
+failures            0
+schoolsup          no
+famsup            yes
+paid               no
+activities         no
+nursery            no
+higher            yes
+internet          yes
+romantic           no
+famrel              5
+freetime            3
+goout               3
+Dalc                1
+Walc                1
+health              3
+absences            4
+G1                  5
+G2                  5
+G3                  6
+Name: 1, dtype: object
+---
+school             GP
+sex                 F
+age                17
+address             U
+famsize           GT3
+Pstatus             A
+Medu                4
+Fedu                4
+Mjob            other
+Fjob          teacher
+reason           home
+guardian       mother
+traveltime          2
+studytime           2
+failures            0
+schoolsup         yes
+famsup            yes
+paid               no
+activities         no
+nursery           yes
+higher            yes
+internet           no
+romantic           no
+famrel              4
+freetime            1
+goout               4
+Dalc                1
+Walc                1
+health              1
+absences            6
+G1                  6
+G2                  5
+G3                  6
+Name: 7, dtype: object
+---
+school                GP
+sex                    F
+age                   15
+address                U
+famsize              GT3
+Pstatus                T
+Medu                   4
+Fedu                   4
+Mjob             teacher
+Fjob              health
+reason        reputation
+guardian          mother
+traveltime             1
+studytime              2
+failures               0
+schoolsup             no
+famsup               yes
+paid                 yes
+activities            no
+nursery              yes
+higher               yes
+internet             yes
+romantic              no
+famrel                 3
+freetime               3
+goout                  3
+Dalc                   1
+Walc                   2
+health                 2
+absences               0
+G1                    10
+G2                     8
+G3                     9
+Name: 10, dtype: object
+---
+school              GP
+sex                  M
+age                 17
+address              U
+famsize            GT3
+Pstatus              T
+Medu                 3
+Fedu                 2
+Mjob          services
+Fjob          services
+reason          course
+guardian        mother
+traveltime           1
+studytime            1
+failures             3
+schoolsup           no
+famsup             yes
+paid                no
+activities         yes
+nursery            yes
+higher             yes
+internet           yes
+romantic            no
+famrel               5
+freetime             5
+goout                5
+Dalc                 2
+Walc                 4
+health               5
+absences            16
+G1                   6
+G2                   5
+G3                   5
+Name: 18, dtype: object
+---
+school              GP
+sex                  F
+age                 15
+address              R
+famsize            GT3
+Pstatus              T
+Medu                 2
+Fedu                 4
+Mjob          services
+Fjob            health
+reason          course
+guardian        mother
+traveltime           1
+studytime            3
+failures             0
+schoolsup          yes
+famsup             yes
+paid               yes
+activities         yes
+nursery            yes
+higher             yes
+internet           yes
+romantic            no
+famrel               4
+freetime             3
+goout                2
+Dalc                 1
+Walc                 1
+health               5
+absences             2
+G1                  10
+G2                   9
+G3                   8
+Name: 24, dtype: object
+---
+school              GP
+sex                  F
+age                 16
+address              U
+famsize            GT3
+Pstatus              T
+Medu                 2
+Fedu                 2
+Mjob          services
+Fjob          services
+reason            home
+guardian        mother
+traveltime           1
+studytime            1
+failures             2
+schoolsup           no
+famsup             yes
+paid               yes
+activities          no
+nursery             no
+higher             yes
+internet           yes
+romantic            no
+famrel               1
+freetime             2
+goout                2
+Dalc                 1
+Walc                 3
+health               5
+absences            14
+G1                   6
+G2                   9
+G3                   8
+Name: 25, dtype: object
+---
+school             GP
+sex                 M
+age                16
+address             U
+famsize           GT3
+Pstatus             T
+Medu                4
+Fedu                4
+Mjob          teacher
+Fjob          teacher
+reason           home
+guardian       mother
+traveltime          1
+studytime           2
+failures            0
+schoolsup          no
+famsup            yes
+paid              yes
+activities        yes
+nursery           yes
+higher            yes
+internet          yes
+romantic          yes
+famrel              4
+freetime            4
+goout               5
+Dalc                5
+Walc                5
+health              5
+absences           16
+G1                 10
+G2                 12
+G3                 11
+Name: 29, dtype: object
+---
+school            GP
+sex                F
+age               15
+address            U
+famsize          GT3
+Pstatus            T
+Medu               2
+Fedu               3
+Mjob           other
+Fjob           other
+reason         other
+guardian      father
+traveltime         2
+studytime          1
+failures           0
+schoolsup         no
+famsup           yes
+paid              no
+activities       yes
+nursery          yes
+higher           yes
+internet          no
+romantic          no
+famrel             3
+freetime           5
+goout              1
+Dalc               1
+Walc               1
+health             5
+absences           0
+G1                 8
+G2                 7
+G3                 6
+Name: 35, dtype: object
+---
+school            GP
+sex                F
+age               16
+address            U
+famsize          LE3
+Pstatus            T
+Medu               2
+Fedu               2
+Mjob           other
+Fjob           other
+reason          home
+guardian      mother
+traveltime         2
+studytime          2
+failures           1
+schoolsup         no
+famsup           yes
+paid              no
+activities       yes
+nursery           no
+higher           yes
+internet         yes
+romantic         yes
+famrel             3
+freetime           3
+goout              3
+Dalc               1
+Walc               2
+health             3
+absences          25
+G1                 7
+G2                10
+G3                11
+Name: 40, dtype: object
+---
+school             GP
+sex                 F
+age                16
+address             U
+famsize           LE3
+Pstatus             T
+Medu                2
+Fedu                2
+Mjob            other
+Fjob          at_home
+reason         course
+guardian       father
+traveltime          2
+studytime           2
+failures            1
+schoolsup         yes
+famsup             no
+paid               no
+activities        yes
+nursery           yes
+higher            yes
+internet          yes
+romantic           no
+famrel              4
+freetime            3
+goout               3
+Dalc                2
+Walc                2
+health              5
+absences           14
+G1                 10
+G2                 10
+G3                  9
+Name: 44, dtype: object
+---
+school            GP
+sex                F
+age               15
+address            U
+famsize          LE3
+Pstatus            A
+Medu               4
+Fedu               3
+Mjob           other
+Fjob           other
+reason        course
+guardian      mother
+traveltime         1
+studytime          2
+failures           0
+schoolsup        yes
+famsup           yes
+paid             yes
+activities       yes
+nursery          yes
+higher           yes
+internet         yes
+romantic         yes
+famrel             5
+freetime           2
+goout              2
+Dalc               1
+Walc               1
+health             5
+absences           8
+G1                 8
+G2                 8
+G3                 6
+Name: 45, dtype: object
+---
+school              GP
+sex                  F
+age                 16
+address              U
+famsize            LE3
+Pstatus              A
+Medu                 3
+Fedu                 3
+Mjob             other
+Fjob          services
+reason            home
+guardian        mother
+traveltime           1
+studytime            2
+failures             0
+schoolsup           no
+famsup             yes
+paid                no
+activities          no
+nursery            yes
+higher             yes
+internet           yes
+romantic            no
+famrel               2
+freetime             3
+goout                5
+Dalc                 1
+Walc                 4
+health               3
+absences            12
+G1                  11
+G2                  12
+G3                  11
+Name: 46, dtype: object
+---
+school              GP
+sex                  F
+age                 15
+address              U
+famsize            GT3
+Pstatus              T
+Medu                 4
+Fedu                 4
+Mjob          services
+Fjob           teacher
+reason           other
+guardian        father
+traveltime           1
+studytime            2
+failures             1
+schoolsup          yes
+famsup             yes
+paid                no
+activities         yes
+nursery             no
+higher             yes
+internet           yes
+romantic            no
+famrel               4
+freetime             4
+goout                4
+Dalc                 1
+Walc                 1
+health               3
+absences             2
+G1                   7
+G2                   7
+G3                   7
+Name: 49, dtype: object
+---
+school             GP
+sex                 M
+age                15
+address             U
+famsize           LE3
+Pstatus             T
+Medu                1
+Fedu                2
+Mjob            other
+Fjob          at_home
+reason           home
+guardian       father
+traveltime          1
+studytime           2
+failures            0
+schoolsup         yes
+famsup            yes
+paid               no
+activities        yes
+nursery           yes
+higher            yes
+internet          yes
+romantic           no
+famrel              4
+freetime            3
+goout               2
+Dalc                1
+Walc                1
+health              5
+absences            2
+G1                  9
+G2                 10
+G3                  9
+Name: 58, dtype: object
+---
+school                GP
+sex                    F
+age                   16
+address                U
+famsize              LE3
+Pstatus                T
+Medu                   1
+Fedu                   2
+Mjob               other
+Fjob            services
+reason        reputation
+guardian          father
+traveltime             1
+studytime              2
+failures               0
+schoolsup            yes
+famsup                no
+paid                  no
+activities           yes
+nursery              yes
+higher               yes
+internet             yes
+romantic              no
+famrel                 4
+freetime               4
+goout                  3
+Dalc                   1
+Walc                   1
+health                 1
+absences               4
+G1                     8
+G2                    10
+G3                     9
+Name: 62, dtype: object
+---
+school             GP
+sex                 F
+age                16
+address             U
+famsize           GT3
+Pstatus             T
+Medu                4
+Fedu                3
+Mjob          teacher
+Fjob           health
+reason           home
+guardian       mother
+traveltime          1
+studytime           3
+failures            0
+schoolsup         yes
+famsup            yes
+paid              yes
+activities        yes
+nursery           yes
+higher            yes
+internet          yes
+romantic           no
+famrel              3
+freetime            4
+goout               4
+Dalc                2
+Walc                4
+health              4
+absences            2
+G1                 10
+G2                  9
+G3                  9
+Name: 63, dtype: object
+---
+school              GP
+sex                  F
+age                 16
+address              U
+famsize            GT3
+Pstatus              T
+Medu                 3
+Fedu                 1
+Mjob          services
+Fjob             other
+reason          course
+guardian        mother
+traveltime           1
+studytime            4
+failures             0
+schoolsup          yes
+famsup             yes
+paid               yes
+activities          no
+nursery            yes
+higher             yes
+internet           yes
+romantic            no
+famrel               4
+freetime             3
+goout                3
+Dalc                 1
+Walc                 2
+health               5
+absences             4
+G1                   7
+G2                   7
+G3                   6
+Name: 67, dtype: object
+---
+school                GP
+sex                    F
+age                   15
+address                R
+famsize              LE3
+Pstatus                T
+Medu                   2
+Fedu                   2
+Mjob              health
+Fjob            services
+reason        reputation
+guardian          mother
+traveltime             2
+studytime              2
+failures               0
+schoolsup            yes
+famsup               yes
+paid                 yes
+activities            no
+nursery              yes
+higher               yes
+internet             yes
+romantic              no
+famrel                 4
+freetime               1
+goout                  3
+Dalc                   1
+Walc                   3
+health                 4
+absences               2
+G1                     8
+G2                     9
+G3                     8
+Name: 68, dtype: object
+---
+school                GP
+sex                    F
+age                   15
+address                R
+famsize              LE3
+Pstatus                T
+Medu                   3
+Fedu                   1
+Mjob               other
+Fjob               other
+reason        reputation
+guardian          father
+traveltime             2
+studytime              4
+failures               0
+schoolsup             no
+famsup               yes
+paid                  no
+activities            no
+nursery               no
+higher               yes
+internet             yes
+romantic              no
+famrel                 4
+freetime               4
+goout                  2
+Dalc                   2
+Walc                   3
+health                 3
+absences              12
+G1                    16
+G2                    16
+G3                    16
+Name: 69, dtype: object
+---
+school                GP
+sex                    F
+age                   15
+address                R
+famsize              GT3
+Pstatus                T
+Medu                   1
+Fedu                   1
+Mjob               other
+Fjob               other
+reason        reputation
+guardian          mother
+traveltime             1
+studytime              2
+failures               2
+schoolsup            yes
+famsup               yes
+paid                  no
+activities            no
+nursery               no
+higher               yes
+internet             yes
+romantic             yes
+famrel                 3
+freetime               3
+goout                  4
+Dalc                   2
+Walc                   4
+health                 5
+absences               2
+G1                     8
+G2                     6
+G3                     5
+Name: 72, dtype: object
+---
+school              GP
+sex                  F
+age                 16
+address              U
+famsize            GT3
+Pstatus              T
+Medu                 3
+Fedu                 3
+Mjob             other
+Fjob          services
+reason            home
+guardian        mother
+traveltime           1
+studytime            2
+failures             0
+schoolsup          yes
+famsup             yes
+paid               yes
+activities         yes
+nursery            yes
+higher             yes
+internet           yes
+romantic            no
+famrel               4
+freetime             3
+goout                3
+Dalc                 2
+Walc                 4
+health               5
+absences            54
+G1                  11
+G2                  12
+G3                  11
+Name: 74, dtype: object
+---
+school             GP
+sex                 F
+age                16
+address             U
+famsize           GT3
+Pstatus             T
+Medu                3
+Fedu                4
+Mjob          at_home
+Fjob            other
+reason         course
+guardian       mother
+traveltime          1
+studytime           2
+failures            0
+schoolsup          no
+famsup            yes
+paid               no
+activities         no
+nursery           yes
+higher            yes
+internet          yes
+romantic           no
+famrel              2
+freetime            4
+goout               3
+Dalc                1
+Walc                2
+health              3
+absences           12
+G1                  5
+G2                  5
+G3                  5
+Name: 79, dtype: object
+---
+school                GP
+sex                    F
+age                   15
+address                U
+famsize              LE3
+Pstatus                T
+Medu                   3
+Fedu                   2
+Mjob            services
+Fjob               other
+reason        reputation
+guardian          mother
+traveltime             1
+studytime              2
+failures               0
+schoolsup             no
+famsup               yes
+paid                 yes
+activities            no
+nursery              yes
+higher               yes
+internet             yes
+romantic              no
+famrel                 4
+freetime               4
+goout                  4
+Dalc                   1
+Walc                   1
+health                 5
+absences              10
+G1                     7
+G2                     6
+G3                     6
+Name: 82, dtype: object
+---
+school                GP
+sex                    F
+age                   15
+address                U
+famsize              GT3
+Pstatus                T
+Medu                   4
+Fedu                   4
+Mjob            services
+Fjob            services
+reason        reputation
+guardian          father
+traveltime             2
+studytime              2
+failures               2
+schoolsup             no
+famsup                no
+paid                 yes
+activities            no
+nursery              yes
+higher               yes
+internet             yes
+romantic             yes
+famrel                 4
+freetime               4
+goout                  4
+Dalc                   2
+Walc                   3
+health                 5
+absences               6
+G1                     7
+G2                     9
+G3                     8
+Name: 85, dtype: object
+---
+school             GP
+sex                 F
+age                16
+address             U
+famsize           LE3
+Pstatus             T
+Medu                2
+Fedu                2
+Mjob          at_home
+Fjob            other
+reason         course
+guardian       mother
+traveltime          1
+studytime           2
+failures            0
+schoolsup          no
+famsup            yes
+paid               no
+activities         no
+nursery           yes
+higher            yes
+internet           no
+romantic           no
+famrel              4
+freetime            3
+goout               4
+Dalc                1
+Walc                2
+health              2
+absences            4
+G1                  8
+G2                  7
+G3                  6
+Name: 86, dtype: object
+---
+school                GP
+sex                    M
+age                   16
+address                U
+famsize              GT3
+Pstatus                T
+Medu                   2
+Fedu                   2
+Mjob            services
+Fjob               other
+reason        reputation
+guardian          father
+traveltime             2
+studytime              2
+failures               1
+schoolsup             no
+famsup                no
+paid                 yes
+activities           yes
+nursery               no
+higher               yes
+internet             yes
+romantic              no
+famrel                 4
+freetime               4
+goout                  2
+Dalc                   1
+Walc                   1
+health                 3
+absences              12
+G1                    11
+G2                    10
+G3                    10
+Name: 88, dtype: object
+---
+school                GP
+sex                    M
+age                   16
+address                U
+famsize              LE3
+Pstatus                A
+Medu                   4
+Fedu                   4
+Mjob             teacher
+Fjob              health
+reason        reputation
+guardian          mother
+traveltime             1
+studytime              2
+failures               0
+schoolsup             no
+famsup               yes
+paid                  no
+activities            no
+nursery              yes
+higher               yes
+internet              no
+romantic              no
+famrel                 4
+freetime               1
+goout                  3
+Dalc                   3
+Walc                   5
+health                 5
+absences              18
+G1                     8
+G2                     6
+G3                     7
+Name: 89, dtype: object
+---
+school            GP
+sex                F
+age               16
+address            U
+famsize          GT3
+Pstatus            T
+Medu               3
+Fedu               3
+Mjob           other
+Fjob           other
+reason          home
+guardian      mother
+traveltime         1
+studytime          3
+failures           0
+schoolsup         no
+famsup           yes
+paid             yes
+activities        no
+nursery          yes
+higher           yes
+internet         yes
+romantic         yes
+famrel             4
+freetime           3
+goout              3
+Dalc               1
+Walc               3
+health             4
+absences           0
+G1                 7
+G2                 7
+G3                 8
+Name: 90, dtype: object
+---
+school            GP
+sex                F
+age               16
+address            U
+famsize          LE3
+Pstatus            T
+Medu               3
+Fedu               1
+Mjob           other
+Fjob           other
+reason          home
+guardian      father
+traveltime         1
+studytime          2
+failures           0
+schoolsup        yes
+famsup           yes
+paid              no
+activities        no
+nursery          yes
+higher           yes
+internet          no
+romantic          no
+famrel             3
+freetime           3
+goout              3
+Dalc               2
+Walc               3
+health             2
+absences           4
+G1                 7
+G2                 6
+G3                 6
+Name: 92, dtype: object
+---
+school             GP
+sex                 F
+age                16
+address             U
+famsize           GT3
+Pstatus             T
+Medu                4
+Fedu                3
+Mjob            other
+Fjob          at_home
+reason         course
+guardian       mother
+traveltime          1
+studytime           3
+failures            0
+schoolsup         yes
+famsup            yes
+paid              yes
+activities         no
+nursery           yes
+higher            yes
+internet          yes
+romantic           no
+famrel              5
+freetime            3
+goout               5
+Dalc                1
+Walc                1
+health              3
+absences            0
+G1                  7
+G2                  9
+G3                  8
+Name: 99, dtype: object
+---
+school              GP
+sex                  M
+age                 16
+address              U
+famsize            GT3
+Pstatus              T
+Medu                 4
+Fedu                 4
+Mjob          services
+Fjob          services
+reason           other
+guardian        mother
+traveltime           1
+studytime            1
+failures             0
+schoolsup          yes
+famsup             yes
+paid               yes
+activities         yes
+nursery            yes
+higher             yes
+internet           yes
+romantic            no
+famrel               4
+freetime             5
+goout                5
+Dalc                 5
+Walc                 5
+health               4
+absences            14
+G1                   7
+G2                   7
+G3                   5
+Name: 100, dtype: object
+---
+school              GP
+sex                  F
+age                 15
+address              U
+famsize            GT3
+Pstatus              T
+Medu                 3
+Fedu                 2
+Mjob          services
+Fjob             other
+reason            home
+guardian        mother
+traveltime           2
+studytime            2
+failures             0
+schoolsup          yes
+famsup             yes
+paid               yes
+activities          no
+nursery            yes
+higher             yes
+internet           yes
+romantic            no
+famrel               4
+freetime             3
+goout                5
+Dalc                 1
+Walc                 1
+health               2
+absences            26
+G1                   7
+G2                   6
+G3                   6
+Name: 103, dtype: object
+---
+school            GP
+sex                F
+age               15
+address            U
+famsize          GT3
+Pstatus            T
+Medu               2
+Fedu               2
+Mjob           other
+Fjob           other
+reason        course
+guardian      mother
+traveltime         1
+studytime          4
+failures           0
+schoolsup        yes
+famsup           yes
+paid             yes
+activities        no
+nursery          yes
+higher           yes
+internet         yes
+romantic          no
+famrel             5
+freetime           1
+goout              2
+Dalc               1
+Walc               1
+health             3
+absences           8
+G1                 7
+G2                 8
+G3                 8
+Name: 106, dtype: object
+---
+school                GP
+sex                    M
+age                   15
+address                R
+famsize              GT3
+Pstatus                T
+Medu                   2
+Fedu                   1
+Mjob              health
+Fjob            services
+reason        reputation
+guardian          mother
+traveltime             1
+studytime              2
+failures               0
+schoolsup             no
+famsup                no
+paid                  no
+activities           yes
+nursery              yes
+higher               yes
+internet             yes
+romantic             yes
+famrel                 5
+freetime               4
+goout                  2
+Dalc                   1
+Walc                   1
+health                 5
+absences               8
+G1                     9
+G2                     9
+G3                     9
+Name: 114, dtype: object
+---
+school            GP
+sex                M
+age               17
+address            R
+famsize          GT3
+Pstatus            T
+Medu               1
+Fedu               3
+Mjob           other
+Fjob           other
+reason        course
+guardian      father
+traveltime         3
+studytime          2
+failures           1
+schoolsup         no
+famsup           yes
+paid              no
+activities       yes
+nursery          yes
+higher           yes
+internet         yes
+romantic          no
+famrel             5
+freetime           2
+goout              4
+Dalc               1
+Walc               4
+health             5
+absences          20
+G1                 9
+G2                 7
+G3                 8
+Name: 118, dtype: object
+---
+school            GP
+sex                M
+age               16
+address            U
+famsize          GT3
+Pstatus            T
+Medu               4
+Fedu               4
+Mjob          health
+Fjob           other
+reason        course
+guardian      mother
+traveltime         1
+studytime          1
+failures           0
+schoolsup         no
+famsup           yes
+paid              no
+activities       yes
+nursery          yes
+higher           yes
+internet         yes
+romantic          no
+famrel             3
+freetime           4
+goout              4
+Dalc               1
+Walc               4
+health             5
+absences          18
+G1                14
+G2                11
+G3                13
+Name: 123, dtype: object
+---
+school            GP
+sex                F
+age               16
+address            U
+famsize          GT3
+Pstatus            T
+Medu               2
+Fedu               2
+Mjob           other
+Fjob           other
+reason          home
+guardian      mother
+traveltime         1
+studytime          2
+failures           0
+schoolsup         no
+famsup            no
+paid             yes
+activities        no
+nursery          yes
+higher           yes
+internet         yes
+romantic         yes
+famrel             5
+freetime           4
+goout              4
+Dalc               1
+Walc               1
+health             5
+absences           0
+G1                 8
+G2                 7
+G3                 8
+Name: 124, dtype: object
+---
+school             GP
+sex                 F
+age                19
+address             U
+famsize           GT3
+Pstatus             T
+Medu                0
+Fedu                1
+Mjob          at_home
+Fjob            other
+reason         course
+guardian        other
+traveltime          1
+studytime           2
+failures            3
+schoolsup          no
+famsup            yes
+paid               no
+activities         no
+nursery            no
+higher             no
+internet           no
+romantic           no
+famrel              3
+freetime            4
+goout               2
+Dalc                1
+Walc                1
+health              5
+absences            2
+G1                  7
+G2                  8
+G3                  9
+Name: 127, dtype: object
+---
+school                GP
+sex                    M
+age                   18
+address                R
+famsize              GT3
+Pstatus                T
+Medu                   2
+Fedu                   2
+Mjob            services
+Fjob               other
+reason        reputation
+guardian          mother
+traveltime             1
+studytime              1
+failures               2
+schoolsup             no
+famsup               yes
+paid                  no
+activities           yes
+nursery              yes
+higher               yes
+internet             yes
+romantic              no
+famrel                 3
+freetime               3
+goout                  3
+Dalc                   1
+Walc                   2
+health                 4
+absences               0
+G1                     7
+G2                     4
+G3                     0
+Name: 128, dtype: object
+---
+school              GP
+sex                  F
+age                 15
+address              R
+famsize            GT3
+Pstatus              T
+Medu                 3
+Fedu                 4
+Mjob          services
+Fjob           teacher
+reason          course
+guardian        father
+traveltime           2
+studytime            3
+failures             2
+schoolsup           no
+famsup             yes
+paid                no
+activities          no
+nursery            yes
+higher             yes
+internet           yes
+romantic           yes
+famrel               4
+freetime             2
+goout                2
+Dalc                 2
+Walc                 2
+health               5
+absences             0
+G1                  12
+G2                   0
+G3                   0
+Name: 130, dtype: object
+---
+school             GP
+sex                 F
+age                15
+address             U
+famsize           GT3
+Pstatus             T
+Medu                1
+Fedu                1
+Mjob          at_home
+Fjob            other
+reason         course
+guardian       mother
+traveltime          3
+studytime           1
+failures            0
+schoolsup          no
+famsup            yes
+paid               no
+activities        yes
+nursery            no
+higher            yes
+internet          yes
+romantic          yes
+famrel              4
+freetime            3
+goout               3
+Dalc                1
+Walc                2
+health              4
+absences            0
+G1                  8
+G2                  0
+G3                  0
+Name: 131, dtype: object
+---
+school            GP
+sex                F
+age               17
+address            U
+famsize          LE3
+Pstatus            T
+Medu               2
+Fedu               2
+Mjob           other
+Fjob           other
+reason        course
+guardian      father
+traveltime         1
+studytime          1
+failures           0
+schoolsup         no
+famsup           yes
+paid              no
+activities        no
+nursery          yes
+higher           yes
+internet         yes
+romantic         yes
+famrel             3
+freetime           4
+goout              4
+Dalc               1
+Walc               3
+health             5
+absences          12
+G1                10
+G2                13
+G3                12
+Name: 132, dtype: object
+---
+school              GP
+sex                  F
+age                 16
+address              U
+famsize            GT3
+Pstatus              A
+Medu                 3
+Fedu                 4
+Mjob          services
+Fjob             other
+reason          course
+guardian        father
+traveltime           1
+studytime            1
+failures             0
+schoolsup           no
+famsup              no
+paid                no
+activities          no
+nursery            yes
+higher             yes
+internet           yes
+romantic            no
+famrel               3
+freetime             2
+goout                1
+Dalc                 1
+Walc                 4
+health               5
+absences            16
+G1                  12
+G2                  11
+G3                  11
+Name: 133, dtype: object
+---
+school             GP
+sex                 M
+age                15
+address             R
+famsize           GT3
+Pstatus             T
+Medu                3
+Fedu                4
+Mjob          at_home
+Fjob          teacher
+reason         course
+guardian       mother
+traveltime          4
+studytime           2
+failures            0
+schoolsup          no
+famsup            yes
+paid               no
+activities         no
+nursery           yes
+higher            yes
+internet           no
+romantic          yes
+famrel              5
+freetime            3
+goout               3
+Dalc                1
+Walc                1
+health              5
+absences            0
+G1                  9
+G2                  0
+G3                  0
+Name: 134, dtype: object
+---
+school              GP
+sex                  F
+age                 15
+address              U
+famsize            GT3
+Pstatus              T
+Medu                 4
+Fedu                 4
+Mjob          services
+Fjob           at_home
+reason          course
+guardian        mother
+traveltime           1
+studytime            3
+failures             0
+schoolsup           no
+famsup             yes
+paid                no
+activities         yes
+nursery            yes
+higher             yes
+internet           yes
+romantic           yes
+famrel               4
+freetime             3
+goout                3
+Dalc                 1
+Walc                 1
+health               5
+absences             0
+G1                  11
+G2                   0
+G3                   0
+Name: 135, dtype: object
+---
+school             GP
+sex                 M
+age                17
+address             R
+famsize           GT3
+Pstatus             T
+Medu                3
+Fedu                4
+Mjob          at_home
+Fjob            other
+reason         course
+guardian       mother
+traveltime          3
+studytime           2
+failures            0
+schoolsup          no
+famsup             no
+paid               no
+activities         no
+nursery           yes
+higher            yes
+internet           no
+romantic           no
+famrel              5
+freetime            4
+goout               5
+Dalc                2
+Walc                4
+health              5
+absences            0
+G1                 10
+G2                  0
+G3                  0
+Name: 136, dtype: object
+---
+school            GP
+sex                F
+age               16
+address            U
+famsize          GT3
+Pstatus            A
+Medu               3
+Fedu               3
+Mjob           other
+Fjob           other
+reason        course
+guardian       other
+traveltime         2
+studytime          1
+failures           2
+schoolsup         no
+famsup           yes
+paid              no
+activities       yes
+nursery           no
+higher           yes
+internet         yes
+romantic         yes
+famrel             4
+freetime           3
+goout              2
+Dalc               1
+Walc               1
+health             5
+absences           0
+G1                 4
+G2                 0
+G3                 0
+Name: 137, dtype: object
+---
+school              GP
+sex                  M
+age                 15
+address              U
+famsize            GT3
+Pstatus              T
+Medu                 4
+Fedu                 3
+Mjob           teacher
+Fjob          services
+reason          course
+guardian        father
+traveltime           2
+studytime            4
+failures             0
+schoolsup          yes
+famsup             yes
+paid                no
+activities          no
+nursery            yes
+higher             yes
+internet           yes
+romantic            no
+famrel               2
+freetime             2
+goout                2
+Dalc                 1
+Walc                 1
+health               3
+absences             0
+G1                   7
+G2                   9
+G3                   0
+Name: 140, dtype: object
+---
+school                GP
+sex                    M
+age                   16
+address                U
+famsize              LE3
+Pstatus                T
+Medu                   2
+Fedu                   2
+Mjob            services
+Fjob            services
+reason        reputation
+guardian          father
+traveltime             2
+studytime              1
+failures               2
+schoolsup             no
+famsup               yes
+paid                  no
+activities           yes
+nursery              yes
+higher               yes
+internet             yes
+romantic              no
+famrel                 2
+freetime               3
+goout                  3
+Dalc                   2
+Walc                   2
+health                 2
+absences               8
+G1                     9
+G2                     9
+G3                     9
+Name: 141, dtype: object
+---
+school            GP
+sex                M
+age               17
+address            U
+famsize          GT3
+Pstatus            T
+Medu               2
+Fedu               1
+Mjob           other
+Fjob           other
+reason          home
+guardian      mother
+traveltime         1
+studytime          1
+failures           3
+schoolsup         no
+famsup           yes
+paid              no
+activities        no
+nursery          yes
+higher           yes
+internet         yes
+romantic          no
+famrel             5
+freetime           4
+goout              5
+Dalc               1
+Walc               2
+health             5
+absences           0
+G1                 5
+G2                 0
+G3                 0
+Name: 144, dtype: object
+---
+school              GP
+sex                  F
+age                 15
+address              U
+famsize            GT3
+Pstatus              T
+Medu                 3
+Fedu                 2
+Mjob            health
+Fjob          services
+reason            home
+guardian        father
+traveltime           1
+studytime            2
+failures             3
+schoolsup           no
+famsup             yes
+paid                no
+activities          no
+nursery            yes
+higher             yes
+internet           yes
+romantic            no
+famrel               3
+freetime             3
+goout                2
+Dalc                 1
+Walc                 1
+health               3
+absences             0
+G1                   6
+G2                   7
+G3                   0
+Name: 146, dtype: object
+---
+school             GP
+sex                 M
+age                16
+address             U
+famsize           GT3
+Pstatus             T
+Medu                4
+Fedu                4
+Mjob          teacher
+Fjob          teacher
+reason         course
+guardian       mother
+traveltime          1
+studytime           1
+failures            0
+schoolsup          no
+famsup            yes
+paid               no
+activities         no
+nursery           yes
+higher             no
+internet          yes
+romantic          yes
+famrel              3
+freetime            3
+goout               2
+Dalc                2
+Walc                1
+health              5
+absences            0
+G1                  7
+G2                  6
+G3                  0
+Name: 148, dtype: object
+---
+school            GP
+sex                M
+age               18
+address            U
+famsize          LE3
+Pstatus            T
+Medu               1
+Fedu               1
+Mjob           other
+Fjob           other
+reason        course
+guardian      mother
+traveltime         1
+studytime          1
+failures           3
+schoolsup         no
+famsup            no
+paid              no
+activities        no
+nursery          yes
+higher            no
+internet         yes
+romantic         yes
+famrel             2
+freetime           3
+goout              5
+Dalc               2
+Walc               5
+health             4
+absences           0
+G1                 6
+G2                 5
+G3                 0
+Name: 150, dtype: object
+---
+school              GP
+sex                  M
+age                 19
+address              U
+famsize            GT3
+Pstatus              T
+Medu                 3
+Fedu                 2
+Mjob          services
+Fjob           at_home
+reason            home
+guardian        mother
+traveltime           1
+studytime            1
+failures             3
+schoolsup           no
+famsup             yes
+paid                no
+activities          no
+nursery            yes
+higher              no
+internet           yes
+romantic           yes
+famrel               4
+freetime             5
+goout                4
+Dalc                 1
+Walc                 1
+health               4
+absences             0
+G1                   5
+G2                   0
+G3                   0
+Name: 153, dtype: object
+---
+school              GP
+sex                  M
+age                 15
+address              R
+famsize            GT3
+Pstatus              T
+Medu                 2
+Fedu                 3
+Mjob           at_home
+Fjob          services
+reason          course
+guardian        mother
+traveltime           1
+studytime            2
+failures             0
+schoolsup          yes
+famsup              no
+paid               yes
+activities         yes
+nursery            yes
+higher             yes
+internet            no
+romantic            no
+famrel               4
+freetime             4
+goout                4
+Dalc                 1
+Walc                 1
+health               1
+absences             2
+G1                  11
+G2                   8
+G3                   8
+Name: 155, dtype: object
+---
+school             GP
+sex                 M
+age                17
+address             R
+famsize           LE3
+Pstatus             T
+Medu                2
+Fedu                1
+Mjob          at_home
+Fjob            other
+reason         course
+guardian       mother
+traveltime          2
+studytime           1
+failures            2
+schoolsup          no
+famsup             no
+paid               no
+activities        yes
+nursery           yes
+higher             no
+internet          yes
+romantic          yes
+famrel              3
+freetime            3
+goout               2
+Dalc                2
+Walc                2
+health              5
+absences            0
+G1                  7
+G2                  6
+G3                  0
+Name: 160, dtype: object
+---
+school            GP
+sex                M
+age               15
+address            R
+famsize          GT3
+Pstatus            T
+Medu               3
+Fedu               2
+Mjob           other
+Fjob           other
+reason        course
+guardian      mother
+traveltime         2
+studytime          2
+failures           2
+schoolsup        yes
+famsup           yes
+paid              no
+activities        no
+nursery          yes
+higher           yes
+internet         yes
+romantic         yes
+famrel             4
+freetime           4
+goout              4
+Dalc               1
+Walc               4
+health             3
+absences           6
+G1                 5
+G2                 9
+G3                 7
+Name: 161, dtype: object
+---
+school            GP
+sex                M
+age               16
+address            U
+famsize          LE3
+Pstatus            T
+Medu               1
+Fedu               2
+Mjob           other
+Fjob           other
+reason        course
+guardian      mother
+traveltime         2
+studytime          1
+failures           1
+schoolsup         no
+famsup            no
+paid              no
+activities       yes
+nursery          yes
+higher           yes
+internet          no
+romantic          no
+famrel             4
+freetime           4
+goout              4
+Dalc               2
+Walc               4
+health             5
+absences           0
+G1                 7
+G2                 0
+G3                 0
+Name: 162, dtype: object
+---
+school              GP
+sex                  M
+age                 17
+address              R
+famsize            LE3
+Pstatus              T
+Medu                 1
+Fedu                 1
+Mjob             other
+Fjob          services
+reason          course
+guardian        mother
+traveltime           4
+studytime            2
+failures             3
+schoolsup           no
+famsup              no
+paid                no
+activities         yes
+nursery            yes
+higher              no
+internet            no
+romantic           yes
+famrel               5
+freetime             3
+goout                5
+Dalc                 1
+Walc                 5
+health               5
+absences             0
+G1                   5
+G2                   8
+G3                   7
+Name: 164, dtype: object
+---
+school              GP
+sex                  M
+age                 16
+address              U
+famsize            GT3
+Pstatus              T
+Medu                 3
+Fedu                 2
+Mjob          services
+Fjob          services
+reason          course
+guardian        mother
+traveltime           2
+studytime            1
+failures             1
+schoolsup           no
+famsup             yes
+paid                no
+activities         yes
+nursery             no
+higher              no
+internet            no
+romantic            no
+famrel               4
+freetime             5
+goout                2
+Dalc                 1
+Walc                 1
+health               2
+absences            16
+G1                  12
+G2                  11
+G3                  12
+Name: 165, dtype: object
+---
+school            GP
+sex                F
+age               16
+address            U
+famsize          GT3
+Pstatus            T
+Medu               2
+Fedu               2
+Mjob           other
+Fjob           other
+reason          home
+guardian      mother
+traveltime         1
+studytime          2
+failures           0
+schoolsup         no
+famsup           yes
+paid             yes
+activities        no
+nursery           no
+higher           yes
+internet         yes
+romantic          no
+famrel             5
+freetime           1
+goout              5
+Dalc               1
+Walc               1
+health             4
+absences           0
+G1                 6
+G2                 7
+G3                 0
+Name: 168, dtype: object
+---
+school            GP
+sex                M
+age               16
+address            U
+famsize          GT3
+Pstatus            T
+Medu               3
+Fedu               4
+Mjob           other
+Fjob           other
+reason        course
+guardian      father
+traveltime         3
+studytime          1
+failures           2
+schoolsup         no
+famsup           yes
+paid              no
+activities       yes
+nursery           no
+higher           yes
+internet         yes
+romantic          no
+famrel             3
+freetime           4
+goout              5
+Dalc               2
+Walc               4
+health             2
+absences           0
+G1                 6
+G2                 5
+G3                 0
+Name: 170, dtype: object
+---
+school              GP
+sex                  F
+age                 16
+address              U
+famsize            GT3
+Pstatus              T
+Medu                 1
+Fedu                 3
+Mjob           at_home
+Fjob          services
+reason            home
+guardian        mother
+traveltime           1
+studytime            2
+failures             3
+schoolsup           no
+famsup              no
+paid                no
+activities         yes
+nursery             no
+higher             yes
+internet           yes
+romantic           yes
+famrel               4
+freetime             3
+goout                5
+Dalc                 1
+Walc                 1
+health               3
+absences             0
+G1                   8
+G2                   7
+G3                   0
+Name: 173, dtype: object
+---
+school                GP
+sex                    F
+age                   16
+address                U
+famsize              LE3
+Pstatus                T
+Medu                   3
+Fedu                   3
+Mjob               other
+Fjob               other
+reason        reputation
+guardian          mother
+traveltime             2
+studytime              2
+failures               0
+schoolsup             no
+famsup               yes
+paid                 yes
+activities           yes
+nursery              yes
+higher               yes
+internet             yes
+romantic              no
+famrel                 4
+freetime               4
+goout                  5
+Dalc                   1
+Walc                   1
+health                 4
+absences               4
+G1                    10
+G2                    11
+G3                     9
+Name: 174, dtype: object
+---
+school             GP
+sex                 M
+age                17
+address             U
+famsize           LE3
+Pstatus             T
+Medu                4
+Fedu                3
+Mjob          teacher
+Fjob            other
+reason         course
+guardian       mother
+traveltime          2
+studytime           2
+failures            0
+schoolsup          no
+famsup             no
+paid              yes
+activities        yes
+nursery           yes
+higher            yes
+internet          yes
+romantic           no
+famrel              4
+freetime            4
+goout               4
+Dalc                4
+Walc                4
+health              4
+absences            4
+G1                 10
+G2                  9
+G3                  9
+Name: 175, dtype: object
+---
+school                GP
+sex                    M
+age                   17
+address                U
+famsize              GT3
+Pstatus                T
+Medu                   3
+Fedu                   3
+Mjob               other
+Fjob               other
+reason        reputation
+guardian          father
+traveltime             1
+studytime              2
+failures               0
+schoolsup             no
+famsup                no
+paid                  no
+activities           yes
+nursery               no
+higher               yes
+internet             yes
+romantic              no
+famrel                 4
+freetime               3
+goout                  4
+Dalc                   1
+Walc                   4
+health                 4
+absences               4
+G1                     6
+G2                     5
+G3                     6
+Name: 177, dtype: object
+---
+school              GP
+sex                  M
+age                 16
+address              R
+famsize            GT3
+Pstatus              T
+Medu                 4
+Fedu                 2
+Mjob           teacher
+Fjob          services
+reason           other
+guardian        mother
+traveltime           1
+studytime            1
+failures             0
+schoolsup           no
+famsup             yes
+paid                no
+activities         yes
+nursery            yes
+higher             yes
+internet           yes
+romantic           yes
+famrel               4
+freetime             3
+goout                3
+Dalc                 3
+Walc                 4
+health               3
+absences            10
+G1                  10
+G2                   8
+G3                   9
+Name: 178, dtype: object
+---
+school             GP
+sex                 M
+age                16
+address             U
+famsize           GT3
+Pstatus             T
+Medu                4
+Fedu                3
+Mjob          teacher
+Fjob            other
+reason           home
+guardian       mother
+traveltime          1
+studytime           2
+failures            0
+schoolsup          no
+famsup            yes
+paid              yes
+activities        yes
+nursery           yes
+higher            yes
+internet          yes
+romantic           no
+famrel              3
+freetime            4
+goout               3
+Dalc                2
+Walc                3
+health              3
+absences           10
+G1                  9
+G2                  8
+G3                  8
+Name: 180, dtype: object
+---
+school                GP
+sex                    F
+age                   17
+address                U
+famsize              LE3
+Pstatus                T
+Medu                   3
+Fedu                   3
+Mjob               other
+Fjob               other
+reason        reputation
+guardian          mother
+traveltime             1
+studytime              2
+failures               0
+schoolsup             no
+famsup               yes
+paid                  no
+activities           yes
+nursery              yes
+higher               yes
+internet             yes
+romantic             yes
+famrel                 5
+freetime               3
+goout                  3
+Dalc                   2
+Walc                   3
+health                 1
+absences              56
+G1                     9
+G2                     9
+G3                     8
+Name: 183, dtype: object
+---
+school                GP
+sex                    F
+age                   16
+address                U
+famsize              GT3
+Pstatus                T
+Medu                   3
+Fedu                   2
+Mjob               other
+Fjob               other
+reason        reputation
+guardian          mother
+traveltime             1
+studytime              2
+failures               0
+schoolsup             no
+famsup               yes
+paid                 yes
+activities            no
+nursery              yes
+higher               yes
+internet             yes
+romantic              no
+famrel                 1
+freetime               2
+goout                  2
+Dalc                   1
+Walc                   2
+health                 1
+absences              14
+G1                    12
+G2                    13
+G3                    12
+Name: 184, dtype: object
+---
+school              GP
+sex                  M
+age                 17
+address              U
+famsize            GT3
+Pstatus              T
+Medu                 3
+Fedu                 3
+Mjob          services
+Fjob          services
+reason           other
+guardian        mother
+traveltime           1
+studytime            2
+failures             0
+schoolsup           no
+famsup             yes
+paid                no
+activities         yes
+nursery            yes
+higher             yes
+internet           yes
+romantic           yes
+famrel               4
+freetime             3
+goout                4
+Dalc                 2
+Walc                 3
+health               4
+absences            12
+G1                  12
+G2                  12
+G3                  11
+Name: 185, dtype: object
+---
+school                GP
+sex                    F
+age                   17
+address                U
+famsize              GT3
+Pstatus                A
+Medu                   3
+Fedu                   3
+Mjob              health
+Fjob               other
+reason        reputation
+guardian          mother
+traveltime             1
+studytime              2
+failures               0
+schoolsup             no
+famsup               yes
+paid                  no
+activities            no
+nursery               no
+higher               yes
+internet             yes
+romantic             yes
+famrel                 3
+freetime               3
+goout                  3
+Dalc                   1
+Walc                   3
+health                 3
+absences               6
+G1                     8
+G2                     7
+G3                     9
+Name: 188, dtype: object
+---
+school              GP
+sex                  F
+age                 17
+address              U
+famsize            GT3
+Pstatus              T
+Medu                 1
+Fedu                 1
+Mjob           at_home
+Fjob          services
+reason          course
+guardian        mother
+traveltime           1
+studytime            2
+failures             0
+schoolsup           no
+famsup              no
+paid                no
+activities         yes
+nursery            yes
+higher             yes
+internet           yes
+romantic            no
+famrel               5
+freetime             3
+goout                3
+Dalc                 1
+Walc                 1
+health               3
+absences             0
+G1                   8
+G2                   8
+G3                   9
+Name: 191, dtype: object
+---
+school              GP
+sex                  M
+age                 17
+address              U
+famsize            GT3
+Pstatus              T
+Medu                 1
+Fedu                 2
+Mjob           at_home
+Fjob          services
+reason           other
+guardian         other
+traveltime           2
+studytime            2
+failures             0
+schoolsup           no
+famsup              no
+paid               yes
+activities         yes
+nursery             no
+higher             yes
+internet           yes
+romantic            no
+famrel               4
+freetime             4
+goout                4
+Dalc                 4
+Walc                 5
+health               5
+absences            12
+G1                   7
+G2                   8
+G3                   8
+Name: 192, dtype: object
+---
+school              GP
+sex                  F
+age                 17
+address              U
+famsize            GT3
+Pstatus              T
+Medu                 4
+Fedu                 4
+Mjob          services
+Fjob           teacher
+reason            home
+guardian        mother
+traveltime           2
+studytime            1
+failures             1
+schoolsup           no
+famsup             yes
+paid                no
+activities          no
+nursery            yes
+higher             yes
+internet           yes
+romantic            no
+famrel               4
+freetime             2
+goout                4
+Dalc                 2
+Walc                 3
+health               2
+absences            24
+G1                  18
+G2                  18
+G3                  18
+Name: 198, dtype: object
+---
+school                GP
+sex                    F
+age                   17
+address                R
+famsize              GT3
+Pstatus                T
+Medu                   2
+Fedu                   2
+Mjob               other
+Fjob               other
+reason        reputation
+guardian          mother
+traveltime             1
+studytime              1
+failures               0
+schoolsup             no
+famsup               yes
+paid                  no
+activities            no
+nursery              yes
+higher               yes
+internet             yes
+romantic              no
+famrel                 5
+freetime               3
+goout                  2
+Dalc                   1
+Walc                   2
+health                 3
+absences              18
+G1                     7
+G2                     6
+G3                     6
+Name: 203, dtype: object
+---
+school              GP
+sex                  F
+age                 17
+address              U
+famsize            GT3
+Pstatus              T
+Medu                 3
+Fedu                 4
+Mjob           at_home
+Fjob          services
+reason            home
+guardian        mother
+traveltime           1
+studytime            3
+failures             1
+schoolsup           no
+famsup             yes
+paid               yes
+activities          no
+nursery            yes
+higher             yes
+internet           yes
+romantic           yes
+famrel               4
+freetime             4
+goout                3
+Dalc                 3
+Walc                 4
+health               5
+absences            28
+G1                  10
+G2                   9
+G3                   9
+Name: 205, dtype: object
+---
+school              GP
+sex                  F
+age                 16
+address              U
+famsize            GT3
+Pstatus              A
+Medu                 3
+Fedu                 1
+Mjob          services
+Fjob             other
+reason          course
+guardian        mother
+traveltime           1
+studytime            2
+failures             3
+schoolsup           no
+famsup             yes
+paid               yes
+activities          no
+nursery            yes
+higher             yes
+internet           yes
+romantic            no
+famrel               2
+freetime             3
+goout                3
+Dalc                 2
+Walc                 2
+health               4
+absences             5
+G1                   7
+G2                   7
+G3                   7
+Name: 206, dtype: object
+---
+school                GP
+sex                    F
+age                   17
+address                R
+famsize              GT3
+Pstatus                T
+Medu                   4
+Fedu                   3
+Mjob             teacher
+Fjob               other
+reason        reputation
+guardian          mother
+traveltime             2
+studytime              3
+failures               0
+schoolsup             no
+famsup               yes
+paid                 yes
+activities           yes
+nursery              yes
+higher               yes
+internet             yes
+romantic             yes
+famrel                 4
+freetime               4
+goout                  2
+Dalc                   1
+Walc                   1
+health                 4
+absences               6
+G1                     7
+G2                     7
+G3                     7
+Name: 209, dtype: object
+---
+school                GP
+sex                    F
+age                   19
+address                U
+famsize              GT3
+Pstatus                T
+Medu                   3
+Fedu                   3
+Mjob               other
+Fjob               other
+reason        reputation
+guardian           other
+traveltime             1
+studytime              4
+failures               0
+schoolsup             no
+famsup               yes
+paid                 yes
+activities           yes
+nursery              yes
+higher               yes
+internet             yes
+romantic              no
+famrel                 4
+freetime               3
+goout                  3
+Dalc                   1
+Walc                   2
+health                 3
+absences              10
+G1                     8
+G2                     8
+G3                     8
+Name: 210, dtype: object
+---
+school              GP
+sex                  M
+age                 17
+address              U
+famsize            LE3
+Pstatus              T
+Medu                 4
+Fedu                 4
+Mjob          services
+Fjob             other
+reason            home
+guardian        mother
+traveltime           1
+studytime            2
+failures             0
+schoolsup           no
+famsup             yes
+paid               yes
+activities          no
+nursery            yes
+higher             yes
+internet           yes
+romantic           yes
+famrel               5
+freetime             3
+goout                5
+Dalc                 4
+Walc                 5
+health               3
+absences            13
+G1                  12
+G2                  12
+G3                  13
+Name: 211, dtype: object
+---
+school              GP
+sex                  M
+age                 18
+address              U
+famsize            GT3
+Pstatus              T
+Medu                 2
+Fedu                 2
+Mjob          services
+Fjob             other
+reason            home
+guardian        mother
+traveltime           1
+studytime            2
+failures             1
+schoolsup           no
+famsup             yes
+paid               yes
+activities         yes
+nursery            yes
+higher             yes
+internet           yes
+romantic            no
+famrel               4
+freetime             4
+goout                4
+Dalc                 2
+Walc                 4
+health               5
+absences            15
+G1                   6
+G2                   7
+G3                   8
+Name: 213, dtype: object
+---
+school              GP
+sex                  F
+age                 17
+address              R
+famsize            LE3
+Pstatus              T
+Medu                 4
+Fedu                 4
+Mjob          services
+Fjob             other
+reason           other
+guardian        mother
+traveltime           1
+studytime            1
+failures             0
+schoolsup           no
+famsup             yes
+paid               yes
+activities          no
+nursery            yes
+higher             yes
+internet            no
+romantic            no
+famrel               5
+freetime             2
+goout                1
+Dalc                 1
+Walc                 2
+health               3
+absences            12
+G1                   8
+G2                  10
+G3                  10
+Name: 214, dtype: object
+---
+school                GP
+sex                    F
+age                   17
+address                U
+famsize              GT3
+Pstatus                T
+Medu                   4
+Fedu                   3
+Mjob               other
+Fjob               other
+reason        reputation
+guardian          mother
+traveltime             1
+studytime              2
+failures               2
+schoolsup             no
+famsup                no
+paid                 yes
+activities            no
+nursery              yes
+higher               yes
+internet             yes
+romantic             yes
+famrel                 3
+freetime               4
+goout                  5
+Dalc                   2
+Walc                   4
+health                 1
+absences              22
+G1                     6
+G2                     6
+G3                     4
+Name: 216, dtype: object
+---
+school              GP
+sex                  M
+age                 18
+address              U
+famsize            LE3
+Pstatus              T
+Medu                 3
+Fedu                 3
+Mjob          services
+Fjob            health
+reason            home
+guardian        father
+traveltime           1
+studytime            2
+failures             1
+schoolsup           no
+famsup             yes
+paid               yes
+activities          no
+nursery            yes
+higher             yes
+internet           yes
+romantic            no
+famrel               3
+freetime             2
+goout                4
+Dalc                 2
+Walc                 4
+health               4
+absences            13
+G1                   6
+G2                   6
+G3                   8
+Name: 217, dtype: object
+---
+school             GP
+sex                 F
+age                17
+address             U
+famsize           GT3
+Pstatus             T
+Medu                2
+Fedu                3
+Mjob          at_home
+Fjob            other
+reason           home
+guardian       father
+traveltime          2
+studytime           1
+failures            0
+schoolsup          no
+famsup            yes
+paid              yes
+activities         no
+nursery           yes
+higher            yes
+internet           no
+romantic           no
+famrel              3
+freetime            3
+goout               3
+Dalc                1
+Walc                4
+health              3
+absences            3
+G1                  7
+G2                  7
+G3                  8
+Name: 218, dtype: object
+---
+school                GP
+sex                    F
+age                   17
+address                R
+famsize              GT3
+Pstatus                T
+Medu                   2
+Fedu                   1
+Mjob             at_home
+Fjob            services
+reason        reputation
+guardian          mother
+traveltime             2
+studytime              2
+failures               0
+schoolsup             no
+famsup               yes
+paid                  no
+activities           yes
+nursery              yes
+higher               yes
+internet             yes
+romantic              no
+famrel                 4
+freetime               2
+goout                  5
+Dalc                   1
+Walc                   2
+health                 5
+absences               2
+G1                     6
+G2                     6
+G3                     6
+Name: 220, dtype: object
+---
+school                GP
+sex                    F
+age                   17
+address                U
+famsize              GT3
+Pstatus                T
+Medu                   1
+Fedu                   1
+Mjob             at_home
+Fjob               other
+reason        reputation
+guardian          mother
+traveltime             1
+studytime              3
+failures               1
+schoolsup             no
+famsup               yes
+paid                  no
+activities           yes
+nursery              yes
+higher               yes
+internet              no
+romantic             yes
+famrel                 4
+freetime               3
+goout                  4
+Dalc                   1
+Walc                   1
+health                 5
+absences               0
+G1                     6
+G2                     5
+G3                     0
+Name: 221, dtype: object
+---
+school                GP
+sex                    F
+age                   18
+address                R
+famsize              GT3
+Pstatus                T
+Medu                   3
+Fedu                   1
+Mjob               other
+Fjob               other
+reason        reputation
+guardian          mother
+traveltime             1
+studytime              2
+failures               1
+schoolsup             no
+famsup                no
+paid                  no
+activities           yes
+nursery              yes
+higher               yes
+internet             yes
+romantic             yes
+famrel                 5
+freetime               3
+goout                  3
+Dalc                   1
+Walc                   1
+health                 4
+absences              16
+G1                     9
+G2                     8
+G3                     7
+Name: 225, dtype: object
+---
+school             GP
+sex                 M
+age                18
+address             U
+famsize           LE3
+Pstatus             T
+Medu                2
+Fedu                1
+Mjob          at_home
+Fjob            other
+reason         course
+guardian       mother
+traveltime          4
+studytime           2
+failures            0
+schoolsup         yes
+famsup            yes
+paid              yes
+activities        yes
+nursery           yes
+higher            yes
+internet          yes
+romantic          yes
+famrel              4
+freetime            3
+goout               2
+Dalc                4
+Walc                5
+health              3
+absences           14
+G1                 10
+G2                  8
+G3                  9
+Name: 228, dtype: object
+---
+school                GP
+sex                    F
+age                   17
+address                U
+famsize              LE3
+Pstatus                T
+Medu                   4
+Fedu                   3
+Mjob              health
+Fjob               other
+reason        reputation
+guardian          father
+traveltime             1
+studytime              2
+failures               0
+schoolsup             no
+famsup                no
+paid                  no
+activities           yes
+nursery              yes
+higher               yes
+internet             yes
+romantic             yes
+famrel                 3
+freetime               2
+goout                  3
+Dalc                   1
+Walc                   2
+health                 3
+absences              14
+G1                    13
+G2                    13
+G3                    14
+Name: 230, dtype: object
+---
+school                GP
+sex                    M
+age                   17
+address                U
+famsize              GT3
+Pstatus                T
+Medu                   4
+Fedu                   4
+Mjob             teacher
+Fjob             teacher
+reason        reputation
+guardian          mother
+traveltime             1
+studytime              2
+failures               0
+schoolsup            yes
+famsup               yes
+paid                  no
+activities           yes
+nursery              yes
+higher               yes
+internet             yes
+romantic             yes
+famrel                 4
+freetime               5
+goout                  5
+Dalc                   1
+Walc                   3
+health                 2
+absences              14
+G1                    11
+G2                     9
+G3                     9
+Name: 232, dtype: object
+---
+school            GP
+sex                M
+age               16
+address            U
+famsize          LE3
+Pstatus            T
+Medu               1
+Fedu               1
+Mjob           other
+Fjob           other
+reason          home
+guardian      mother
+traveltime         2
+studytime          2
+failures           0
+schoolsup         no
+famsup           yes
+paid             yes
+activities        no
+nursery          yes
+higher           yes
+internet         yes
+romantic          no
+famrel             3
+freetime           4
+goout              2
+Dalc               1
+Walc               1
+health             5
+absences          18
+G1                 9
+G2                 7
+G3                 6
+Name: 234, dtype: object
+---
+school            GP
+sex                F
+age               16
+address            U
+famsize          GT3
+Pstatus            T
+Medu               2
+Fedu               1
+Mjob           other
+Fjob           other
+reason          home
+guardian      mother
+traveltime         1
+studytime          1
+failures           0
+schoolsup         no
+famsup            no
+paid              no
+activities        no
+nursery          yes
+higher           yes
+internet         yes
+romantic         yes
+famrel             4
+freetime           5
+goout              2
+Dalc               1
+Walc               1
+health             5
+absences          20
+G1                13
+G2                12
+G3                12
+Name: 237, dtype: object
+---
+school                GP
+sex                    M
+age                   18
+address                U
+famsize              GT3
+Pstatus                T
+Medu                   2
+Fedu                   2
+Mjob               other
+Fjob            services
+reason        reputation
+guardian          father
+traveltime             1
+studytime              2
+failures               1
+schoolsup             no
+famsup                no
+paid                  no
+activities            no
+nursery              yes
+higher                no
+internet             yes
+romantic              no
+famrel                 5
+freetime               5
+goout                  4
+Dalc                   3
+Walc                   5
+health                 2
+absences               0
+G1                     7
+G2                     7
+G3                     0
+Name: 239, dtype: object
+---
+school            GP
+sex                M
+age               17
+address            U
+famsize          LE3
+Pstatus            T
+Medu               4
+Fedu               3
+Mjob          health
+Fjob           other
+reason        course
+guardian      mother
+traveltime         2
+studytime          2
+failures           0
+schoolsup         no
+famsup            no
+paid              no
+activities       yes
+nursery          yes
+higher           yes
+internet         yes
+romantic         yes
+famrel             2
+freetime           5
+goout              5
+Dalc               1
+Walc               4
+health             5
+absences          14
+G1                12
+G2                12
+G3                12
+Name: 240, dtype: object
+---
+school             GP
+sex                 M
+age                16
+address             U
+famsize           LE3
+Pstatus             T
+Medu                4
+Fedu                3
+Mjob          teacher
+Fjob            other
+reason         course
+guardian       mother
+traveltime          1
+studytime           1
+failures            0
+schoolsup          no
+famsup             no
+paid               no
+activities        yes
+nursery            no
+higher            yes
+internet          yes
+romantic           no
+famrel              5
+freetime            4
+goout               5
+Dalc                1
+Walc                1
+health              3
+absences            0
+G1                  6
+G2                  0
+G3                  0
+Name: 242, dtype: object
+---
+school            GP
+sex                F
+age               18
+address            U
+famsize          GT3
+Pstatus            T
+Medu               2
+Fedu               1
+Mjob           other
+Fjob           other
+reason        course
+guardian       other
+traveltime         2
+studytime          3
+failures           0
+schoolsup         no
+famsup           yes
+paid             yes
+activities        no
+nursery           no
+higher           yes
+internet         yes
+romantic         yes
+famrel             4
+freetime           4
+goout              4
+Dalc               1
+Walc               1
+health             3
+absences           0
+G1                 7
+G2                 0
+G3                 0
+Name: 244, dtype: object
+---
+school              GP
+sex                  M
+age                 22
+address              U
+famsize            GT3
+Pstatus              T
+Medu                 3
+Fedu                 1
+Mjob          services
+Fjob          services
+reason           other
+guardian        mother
+traveltime           1
+studytime            1
+failures             3
+schoolsup           no
+famsup              no
+paid                no
+activities          no
+nursery             no
+higher              no
+internet           yes
+romantic           yes
+famrel               5
+freetime             4
+goout                5
+Dalc                 5
+Walc                 5
+health               1
+absences            16
+G1                   6
+G2                   8
+G3                   8
+Name: 247, dtype: object
+---
+school              GP
+sex                  M
+age                 18
+address              R
+famsize            LE3
+Pstatus              T
+Medu                 3
+Fedu                 3
+Mjob             other
+Fjob          services
+reason          course
+guardian        mother
+traveltime           1
+studytime            2
+failures             1
+schoolsup           no
+famsup             yes
+paid                no
+activities          no
+nursery            yes
+higher             yes
+internet           yes
+romantic           yes
+famrel               4
+freetime             3
+goout                3
+Dalc                 1
+Walc                 3
+health               5
+absences             8
+G1                   3
+G2                   5
+G3                   5
+Name: 248, dtype: object
+---
+school              GP
+sex                  M
+age                 18
+address              U
+famsize            GT3
+Pstatus              T
+Medu                 3
+Fedu                 2
+Mjob          services
+Fjob             other
+reason          course
+guardian        mother
+traveltime           2
+studytime            1
+failures             1
+schoolsup           no
+famsup              no
+paid                no
+activities          no
+nursery            yes
+higher              no
+internet           yes
+romantic            no
+famrel               4
+freetime             4
+goout                5
+Dalc                 2
+Walc                 4
+health               5
+absences             0
+G1                   6
+G2                   8
+G3                   8
+Name: 250, dtype: object
+---
+school              GP
+sex                  M
+age                 18
+address              U
+famsize            GT3
+Pstatus              T
+Medu                 2
+Fedu                 1
+Mjob          services
+Fjob          services
+reason           other
+guardian        mother
+traveltime           1
+studytime            1
+failures             1
+schoolsup           no
+famsup              no
+paid                no
+activities          no
+nursery             no
+higher              no
+internet           yes
+romantic            no
+famrel               3
+freetime             2
+goout                5
+Dalc                 2
+Walc                 5
+health               5
+absences             4
+G1                   6
+G2                   9
+G3                   8
+Name: 252, dtype: object
+---
+school            GP
+sex                M
+age               16
+address            R
+famsize          GT3
+Pstatus            T
+Medu               2
+Fedu               1
+Mjob           other
+Fjob           other
+reason        course
+guardian      mother
+traveltime         2
+studytime          1
+failures           0
+schoolsup         no
+famsup            no
+paid              no
+activities       yes
+nursery           no
+higher           yes
+internet          no
+romantic          no
+famrel             3
+freetime           3
+goout              2
+Dalc               1
+Walc               3
+health             3
+absences           0
+G1                 8
+G2                 9
+G3                 8
+Name: 253, dtype: object
+---
+school            GP
+sex                M
+age               17
+address            U
+famsize          LE3
+Pstatus            T
+Medu               1
+Fedu               1
+Mjob          health
+Fjob           other
+reason        course
+guardian      mother
+traveltime         2
+studytime          1
+failures           1
+schoolsup         no
+famsup           yes
+paid              no
+activities       yes
+nursery          yes
+higher           yes
+internet         yes
+romantic          no
+famrel             4
+freetime           4
+goout              4
+Dalc               1
+Walc               2
+health             5
+absences           2
+G1                 7
+G2                 9
+G3                 8
+Name: 255, dtype: object
+---
+school                GP
+sex                    M
+age                   19
+address                U
+famsize              LE3
+Pstatus                A
+Medu                   4
+Fedu                   3
+Mjob            services
+Fjob             at_home
+reason        reputation
+guardian          mother
+traveltime             1
+studytime              2
+failures               0
+schoolsup             no
+famsup               yes
+paid                  no
+activities            no
+nursery              yes
+higher               yes
+internet             yes
+romantic              no
+famrel                 4
+freetime               3
+goout                  1
+Dalc                   1
+Walc                   1
+health                 1
+absences              12
+G1                    11
+G2                    11
+G3                    11
+Name: 257, dtype: object
+---
+school              GP
+sex                  F
+age                 17
+address              U
+famsize            LE3
+Pstatus              T
+Medu                 2
+Fedu                 2
+Mjob          services
+Fjob          services
+reason          course
+guardian        father
+traveltime           1
+studytime            4
+failures             0
+schoolsup           no
+famsup              no
+paid               yes
+activities         yes
+nursery            yes
+higher             yes
+internet           yes
+romantic           yes
+famrel               3
+freetime             4
+goout                1
+Dalc                 1
+Walc                 1
+health               2
+absences             0
+G1                  10
+G2                   9
+G3                   0
+Name: 259, dtype: object
+---
+school              GP
+sex                  F
+age                 18
+address              U
+famsize            GT3
+Pstatus              T
+Medu                 4
+Fedu                 3
+Mjob          services
+Fjob             other
+reason            home
+guardian        father
+traveltime           1
+studytime            2
+failures             0
+schoolsup           no
+famsup             yes
+paid               yes
+activities          no
+nursery            yes
+higher             yes
+internet           yes
+romantic           yes
+famrel               3
+freetime             1
+goout                2
+Dalc                 1
+Walc                 3
+health               2
+absences            21
+G1                  17
+G2                  18
+G3                  18
+Name: 260, dtype: object
+---
+school             GP
+sex                 M
+age                18
+address             U
+famsize           GT3
+Pstatus             T
+Medu                4
+Fedu                3
+Mjob          teacher
+Fjob            other
+reason         course
+guardian       mother
+traveltime          1
+studytime           2
+failures            0
+schoolsup          no
+famsup            yes
+paid              yes
+activities         no
+nursery            no
+higher            yes
+internet          yes
+romantic           no
+famrel              4
+freetime            3
+goout               2
+Dalc                1
+Walc                1
+health              3
+absences            2
+G1                  8
+G2                  8
+G3                  8
+Name: 261, dtype: object
+---
+school            GP
+sex                F
+age               17
+address            U
+famsize          GT3
+Pstatus            T
+Medu               3
+Fedu               3
+Mjob           other
+Fjob           other
+reason          home
+guardian      mother
+traveltime         1
+studytime          3
+failures           0
+schoolsup         no
+famsup            no
+paid              no
+activities       yes
+nursery           no
+higher           yes
+internet          no
+romantic          no
+famrel             3
+freetime           2
+goout              3
+Dalc               1
+Walc               1
+health             4
+absences           4
+G1                10
+G2                 9
+G3                 9
+Name: 263, dtype: object
+---
+school              GP
+sex                  F
+age                 18
+address              U
+famsize            GT3
+Pstatus              T
+Medu                 2
+Fedu                 2
+Mjob           at_home
+Fjob          services
+reason            home
+guardian        mother
+traveltime           1
+studytime            3
+failures             0
+schoolsup           no
+famsup             yes
+paid               yes
+activities         yes
+nursery            yes
+higher             yes
+internet           yes
+romantic           yes
+famrel               4
+freetime             3
+goout                3
+Dalc                 1
+Walc                 1
+health               3
+absences             0
+G1                   9
+G2                  10
+G3                   0
+Name: 264, dtype: object
+---
+school                GP
+sex                    M
+age                   18
+address                R
+famsize              LE3
+Pstatus                A
+Medu                   3
+Fedu                   4
+Mjob               other
+Fjob               other
+reason        reputation
+guardian          mother
+traveltime             2
+studytime              2
+failures               0
+schoolsup             no
+famsup               yes
+paid                 yes
+activities           yes
+nursery              yes
+higher               yes
+internet             yes
+romantic              no
+famrel                 4
+freetime               2
+goout                  5
+Dalc                   3
+Walc                   4
+health                 1
+absences              13
+G1                    17
+G2                    17
+G3                    17
+Name: 265, dtype: object
+---
+school                GP
+sex                    F
+age                   18
+address                R
+famsize              GT3
+Pstatus                T
+Medu                   2
+Fedu                   1
+Mjob               other
+Fjob               other
+reason        reputation
+guardian          mother
+traveltime             2
+studytime              2
+failures               0
+schoolsup             no
+famsup               yes
+paid                  no
+activities            no
+nursery              yes
+higher                no
+internet             yes
+romantic             yes
+famrel                 4
+freetime               3
+goout                  5
+Dalc                   1
+Walc                   2
+health                 3
+absences               0
+G1                     6
+G2                     0
+G3                     0
+Name: 269, dtype: object
+---
+school              GP
+sex                  F
+age                 19
+address              U
+famsize            GT3
+Pstatus              T
+Medu                 3
+Fedu                 3
+Mjob             other
+Fjob          services
+reason            home
+guardian         other
+traveltime           1
+studytime            2
+failures             2
+schoolsup           no
+famsup             yes
+paid               yes
+activities         yes
+nursery            yes
+higher             yes
+internet           yes
+romantic            no
+famrel               4
+freetime             3
+goout                5
+Dalc                 3
+Walc                 3
+health               5
+absences            15
+G1                   9
+G2                   9
+G3                   9
+Name: 270, dtype: object
+---
+school              GP
+sex                  F
+age                 18
+address              R
+famsize            GT3
+Pstatus              A
+Medu                 3
+Fedu                 2
+Mjob             other
+Fjob          services
+reason            home
+guardian        mother
+traveltime           2
+studytime            2
+failures             0
+schoolsup           no
+famsup              no
+paid                no
+activities          no
+nursery             no
+higher              no
+internet           yes
+romantic           yes
+famrel               4
+freetime             1
+goout                1
+Dalc                 1
+Walc                 1
+health               5
+absences            75
+G1                  10
+G2                   9
+G3                   9
+Name: 276, dtype: object
+---
+school              GP
+sex                  M
+age                 18
+address              U
+famsize            GT3
+Pstatus              T
+Medu                 4
+Fedu                 4
+Mjob           teacher
+Fjob          services
+reason            home
+guardian        mother
+traveltime           2
+studytime            1
+failures             0
+schoolsup           no
+famsup              no
+paid               yes
+activities         yes
+nursery            yes
+higher             yes
+internet           yes
+romantic            no
+famrel               3
+freetime             2
+goout                4
+Dalc                 1
+Walc                 4
+health               3
+absences            22
+G1                   9
+G2                   9
+G3                   9
+Name: 277, dtype: object
+---
+school                GP
+sex                    F
+age                   18
+address                U
+famsize              GT3
+Pstatus                T
+Medu                   4
+Fedu                   4
+Mjob              health
+Fjob              health
+reason        reputation
+guardian          father
+traveltime             1
+studytime              2
+failures               1
+schoolsup            yes
+famsup               yes
+paid                  no
+activities           yes
+nursery              yes
+higher               yes
+internet             yes
+romantic             yes
+famrel                 2
+freetime               4
+goout                  4
+Dalc                   1
+Walc                   1
+health                 4
+absences              15
+G1                     9
+G2                     8
+G3                     8
+Name: 278, dtype: object
+---
+school              GP
+sex                  M
+age                 17
+address              U
+famsize            LE3
+Pstatus              A
+Medu                 4
+Fedu                 1
+Mjob          services
+Fjob             other
+reason            home
+guardian        mother
+traveltime           2
+studytime            1
+failures             0
+schoolsup           no
+famsup              no
+paid               yes
+activities         yes
+nursery            yes
+higher             yes
+internet           yes
+romantic           yes
+famrel               4
+freetime             5
+goout                4
+Dalc                 2
+Walc                 4
+health               5
+absences            30
+G1                   8
+G2                   8
+G3                   8
+Name: 280, dtype: object
+---
+school              GP
+sex                  M
+age                 17
+address              U
+famsize            LE3
+Pstatus              A
+Medu                 3
+Fedu                 2
+Mjob           teacher
+Fjob          services
+reason            home
+guardian        mother
+traveltime           1
+studytime            1
+failures             1
+schoolsup           no
+famsup              no
+paid                no
+activities          no
+nursery            yes
+higher             yes
+internet           yes
+romantic            no
+famrel               4
+freetime             4
+goout                4
+Dalc                 3
+Walc                 4
+health               3
+absences            19
+G1                  11
+G2                   9
+G3                  10
+Name: 281, dtype: object
+---
+school             GP
+sex                 M
+age                18
+address             U
+famsize           GT3
+Pstatus             T
+Medu                4
+Fedu                2
+Mjob          teacher
+Fjob            other
+reason           home
+guardian       mother
+traveltime          1
+studytime           2
+failures            0
+schoolsup          no
+famsup            yes
+paid              yes
+activities        yes
+nursery           yes
+higher            yes
+internet          yes
+romantic          yes
+famrel              4
+freetime            3
+goout               2
+Dalc                1
+Walc                4
+health              5
+absences           11
+G1                 12
+G2                 11
+G3                 11
+Name: 290, dtype: object
+---
+school                GP
+sex                    F
+age                   18
+address                U
+famsize              LE3
+Pstatus                T
+Medu                   2
+Fedu                   1
+Mjob            services
+Fjob             at_home
+reason        reputation
+guardian          mother
+traveltime             1
+studytime              2
+failures               1
+schoolsup             no
+famsup                no
+paid                  no
+activities            no
+nursery              yes
+higher               yes
+internet             yes
+romantic             yes
+famrel                 5
+freetime               4
+goout                  3
+Dalc                   1
+Walc                   1
+health                 5
+absences              12
+G1                    12
+G2                    12
+G3                    13
+Name: 292, dtype: object
+---
+school                GP
+sex                    F
+age                   19
+address                U
+famsize              GT3
+Pstatus                T
+Medu                   4
+Fedu                   4
+Mjob              health
+Fjob               other
+reason        reputation
+guardian           other
+traveltime             2
+studytime              2
+failures               0
+schoolsup             no
+famsup               yes
+paid                 yes
+activities           yes
+nursery              yes
+higher               yes
+internet             yes
+romantic              no
+famrel                 2
+freetime               3
+goout                  4
+Dalc                   2
+Walc                   3
+health                 2
+absences               0
+G1                    10
+G2                     9
+G3                     0
+Name: 296, dtype: object
+---
+school           GP
+sex               F
+age              18
+address           U
+famsize         LE3
+Pstatus           T
+Medu              4
+Fedu              3
+Mjob          other
+Fjob          other
+reason         home
+guardian      other
+traveltime        2
+studytime         2
+failures          0
+schoolsup        no
+famsup          yes
+paid            yes
+activities       no
+nursery         yes
+higher          yes
+internet        yes
+romantic        yes
+famrel            4
+freetime          4
+goout             5
+Dalc              1
+Walc              2
+health            2
+absences         10
+G1               10
+G2                8
+G3                8
+Name: 297, dtype: object
+---
+school            GP
+sex                F
+age               18
+address            U
+famsize          LE3
+Pstatus            A
+Medu               4
+Fedu               4
+Mjob          health
+Fjob           other
+reason          home
+guardian      mother
+traveltime         1
+studytime          2
+failures           0
+schoolsup         no
+famsup           yes
+paid              no
+activities        no
+nursery          yes
+higher           yes
+internet         yes
+romantic         yes
+famrel             4
+freetime           2
+goout              4
+Dalc               1
+Walc               1
+health             4
+absences          14
+G1                12
+G2                10
+G3                11
+Name: 300, dtype: object
+---
+school           GP
+sex               M
+age              19
+address           U
+famsize         GT3
+Pstatus           T
+Medu              3
+Fedu              3
+Mjob          other
+Fjob          other
+reason         home
+guardian      other
+traveltime        1
+studytime         2
+failures          1
+schoolsup        no
+famsup          yes
+paid             no
+activities      yes
+nursery         yes
+higher          yes
+internet        yes
+romantic        yes
+famrel            4
+freetime          4
+goout             4
+Dalc              1
+Walc              1
+health            3
+absences         20
+G1               15
+G2               14
+G3               13
+Name: 304, dtype: object
+---
+school                GP
+sex                    M
+age                   19
+address                U
+famsize              GT3
+Pstatus                T
+Medu                   4
+Fedu                   4
+Mjob             teacher
+Fjob            services
+reason        reputation
+guardian           other
+traveltime             2
+studytime              1
+failures               1
+schoolsup             no
+famsup               yes
+paid                 yes
+activities            no
+nursery              yes
+higher               yes
+internet             yes
+romantic             yes
+famrel                 4
+freetime               3
+goout                  4
+Dalc                   1
+Walc                   1
+health                 4
+absences              38
+G1                     8
+G2                     9
+G3                     8
+Name: 307, dtype: object
+---
+school                GP
+sex                    F
+age                   19
+address                U
+famsize              LE3
+Pstatus                T
+Medu                   1
+Fedu                   1
+Mjob             at_home
+Fjob               other
+reason        reputation
+guardian           other
+traveltime             1
+studytime              2
+failures               1
+schoolsup            yes
+famsup               yes
+paid                  no
+activities           yes
+nursery               no
+higher               yes
+internet             yes
+romantic              no
+famrel                 4
+freetime               4
+goout                  3
+Dalc                   1
+Walc                   3
+health                 3
+absences              18
+G1                    12
+G2                    10
+G3                    10
+Name: 309, dtype: object
+---
+school              GP
+sex                  F
+age                 19
+address              U
+famsize            LE3
+Pstatus              T
+Medu                 1
+Fedu                 2
+Mjob          services
+Fjob          services
+reason            home
+guardian         other
+traveltime           1
+studytime            2
+failures             1
+schoolsup           no
+famsup              no
+paid                no
+activities         yes
+nursery             no
+higher             yes
+internet            no
+romantic           yes
+famrel               4
+freetime             2
+goout                4
+Dalc                 2
+Walc                 2
+health               3
+absences             0
+G1                   9
+G2                   9
+G3                   0
+Name: 310, dtype: object
+---
+school             GP
+sex                 F
+age                19
+address             U
+famsize           GT3
+Pstatus             T
+Medu                2
+Fedu                1
+Mjob          at_home
+Fjob            other
+reason          other
+guardian        other
+traveltime          3
+studytime           2
+failures            0
+schoolsup          no
+famsup            yes
+paid               no
+activities         no
+nursery           yes
+higher             no
+internet          yes
+romantic          yes
+famrel              3
+freetime            4
+goout               1
+Dalc                1
+Walc                1
+health              2
+absences           20
+G1                 14
+G2                 12
+G3                 13
+Name: 311, dtype: object
+---
+school                GP
+sex                    F
+age                   19
+address                U
+famsize              LE3
+Pstatus                T
+Medu                   3
+Fedu                   2
+Mjob            services
+Fjob               other
+reason        reputation
+guardian           other
+traveltime             2
+studytime              2
+failures               1
+schoolsup             no
+famsup               yes
+paid                 yes
+activities            no
+nursery               no
+higher               yes
+internet             yes
+romantic             yes
+famrel                 4
+freetime               2
+goout                  2
+Dalc                   1
+Walc                   2
+health                 1
+absences              22
+G1                    13
+G2                    10
+G3                    11
+Name: 313, dtype: object
+---
+school             GP
+sex                 F
+age                19
+address             U
+famsize           GT3
+Pstatus             T
+Medu                1
+Fedu                1
+Mjob          at_home
+Fjob           health
+reason           home
+guardian        other
+traveltime          1
+studytime           3
+failures            2
+schoolsup          no
+famsup             no
+paid               no
+activities         no
+nursery            no
+higher            yes
+internet          yes
+romantic          yes
+famrel              4
+freetime            1
+goout               2
+Dalc                1
+Walc                1
+health              3
+absences           14
+G1                 15
+G2                 13
+G3                 13
+Name: 314, dtype: object
+---
+school                GP
+sex                    F
+age                   19
+address                R
+famsize              GT3
+Pstatus                T
+Medu                   2
+Fedu                   3
+Mjob               other
+Fjob               other
+reason        reputation
+guardian           other
+traveltime             1
+studytime              3
+failures               1
+schoolsup             no
+famsup                no
+paid                  no
+activities            no
+nursery              yes
+higher               yes
+internet             yes
+romantic             yes
+famrel                 4
+freetime               1
+goout                  2
+Dalc                   1
+Walc                   1
+health                 3
+absences              40
+G1                    13
+G2                    11
+G3                    11
+Name: 315, dtype: object
+---
+school              GP
+sex                  F
+age                 18
+address              U
+famsize            GT3
+Pstatus              T
+Medu                 2
+Fedu                 1
+Mjob          services
+Fjob             other
+reason          course
+guardian        mother
+traveltime           2
+studytime            2
+failures             0
+schoolsup           no
+famsup             yes
+paid               yes
+activities         yes
+nursery            yes
+higher             yes
+internet           yes
+romantic            no
+famrel               5
+freetime             3
+goout                3
+Dalc                 1
+Walc                 2
+health               1
+absences             0
+G1                   8
+G2                   8
+G3                   0
+Name: 316, dtype: object
+---
+school            GP
+sex                F
+age               18
+address            U
+famsize          GT3
+Pstatus            T
+Medu               4
+Fedu               3
+Mjob           other
+Fjob           other
+reason        course
+guardian      mother
+traveltime         1
+studytime          3
+failures           0
+schoolsup         no
+famsup           yes
+paid             yes
+activities       yes
+nursery          yes
+higher           yes
+internet         yes
+romantic         yes
+famrel             4
+freetime           3
+goout              4
+Dalc               1
+Walc               1
+health             5
+absences           9
+G1                 9
+G2                10
+G3                 9
+Name: 317, dtype: object
+---
+school              GP
+sex                  F
+age                 17
+address              U
+famsize            GT3
+Pstatus              A
+Medu                 4
+Fedu                 3
+Mjob          services
+Fjob          services
+reason          course
+guardian        mother
+traveltime           1
+studytime            2
+failures             0
+schoolsup           no
+famsup             yes
+paid               yes
+activities          no
+nursery            yes
+higher             yes
+internet           yes
+romantic           yes
+famrel               5
+freetime             2
+goout                2
+Dalc                 1
+Walc                 2
+health               5
+absences            23
+G1                  13
+G2                  13
+G3                  13
+Name: 320, dtype: object
+---
+school            GP
+sex                F
+age               17
+address            U
+famsize          GT3
+Pstatus            T
+Medu               2
+Fedu               2
+Mjob           other
+Fjob           other
+reason        course
+guardian      mother
+traveltime         1
+studytime          2
+failures           0
+schoolsup         no
+famsup           yes
+paid              no
+activities        no
+nursery          yes
+higher           yes
+internet          no
+romantic         yes
+famrel             4
+freetime           2
+goout              2
+Dalc               1
+Walc               1
+health             3
+absences          12
+G1                11
+G2                 9
+G3                 9
+Name: 321, dtype: object
+---
+school              GP
+sex                  F
+age                 17
+address              U
+famsize            GT3
+Pstatus              T
+Medu                 4
+Fedu                 4
+Mjob           teacher
+Fjob          services
+reason          course
+guardian        mother
+traveltime           1
+studytime            3
+failures             0
+schoolsup           no
+famsup             yes
+paid               yes
+activities         yes
+nursery            yes
+higher             yes
+internet           yes
+romantic            no
+famrel               5
+freetime             4
+goout                4
+Dalc                 1
+Walc                 3
+health               4
+absences             7
+G1                  10
+G2                   9
+G3                   9
+Name: 328, dtype: object
+---
+school            GP
+sex                M
+age               18
+address            U
+famsize          LE3
+Pstatus            T
+Medu               2
+Fedu               2
+Mjob           other
+Fjob           other
+reason        course
+guardian      mother
+traveltime         1
+studytime          4
+failures           0
+schoolsup         no
+famsup           yes
+paid              no
+activities       yes
+nursery          yes
+higher           yes
+internet         yes
+romantic          no
+famrel             4
+freetime           5
+goout              5
+Dalc               2
+Walc               4
+health             5
+absences           2
+G1                 9
+G2                 8
+G3                 8
+Name: 330, dtype: object
+---
+school              GP
+sex                  F
+age                 18
+address              U
+famsize            GT3
+Pstatus              T
+Medu                 3
+Fedu                 3
+Mjob          services
+Fjob          services
+reason            home
+guardian        mother
+traveltime           1
+studytime            2
+failures             0
+schoolsup           no
+famsup              no
+paid                no
+activities         yes
+nursery            yes
+higher             yes
+internet           yes
+romantic            no
+famrel               5
+freetime             3
+goout                4
+Dalc                 1
+Walc                 1
+health               4
+absences             0
+G1                   7
+G2                   0
+G3                   0
+Name: 332, dtype: object
+---
+school           GP
+sex               F
+age              18
+address           U
+famsize         LE3
+Pstatus           T
+Medu              2
+Fedu              2
+Mjob          other
+Fjob          other
+reason         home
+guardian      other
+traveltime        1
+studytime         2
+failures          0
+schoolsup        no
+famsup           no
+paid             no
+activities      yes
+nursery          no
+higher          yes
+internet        yes
+romantic        yes
+famrel            4
+freetime          3
+goout             3
+Dalc              1
+Walc              1
+health            2
+absences          0
+G1                8
+G2                8
+G3                0
+Name: 333, dtype: object
+---
+school             GP
+sex                 F
+age                18
+address             R
+famsize           GT3
+Pstatus             T
+Medu                2
+Fedu                2
+Mjob          at_home
+Fjob            other
+reason         course
+guardian       mother
+traveltime          2
+studytime           4
+failures            0
+schoolsup          no
+famsup             no
+paid               no
+activities        yes
+nursery           yes
+higher            yes
+internet           no
+romantic           no
+famrel              4
+freetime            4
+goout               4
+Dalc                1
+Walc                1
+health              4
+absences            0
+G1                 10
+G2                  9
+G3                  0
+Name: 334, dtype: object
+---
+school              GP
+sex                  F
+age                 17
+address              U
+famsize            GT3
+Pstatus              T
+Medu                 3
+Fedu                 4
+Mjob          services
+Fjob             other
+reason          course
+guardian        mother
+traveltime           1
+studytime            3
+failures             0
+schoolsup           no
+famsup              no
+paid                no
+activities          no
+nursery            yes
+higher             yes
+internet           yes
+romantic            no
+famrel               4
+freetime             4
+goout                5
+Dalc                 1
+Walc                 3
+health               5
+absences            16
+G1                  16
+G2                  15
+G3                  15
+Name: 335, dtype: object
+---
+school              GP
+sex                  F
+age                 19
+address              R
+famsize            GT3
+Pstatus              A
+Medu                 3
+Fedu                 1
+Mjob          services
+Fjob           at_home
+reason            home
+guardian         other
+traveltime           1
+studytime            3
+failures             1
+schoolsup           no
+famsup              no
+paid               yes
+activities          no
+nursery            yes
+higher             yes
+internet            no
+romantic            no
+famrel               5
+freetime             4
+goout                3
+Dalc                 1
+Walc                 2
+health               5
+absences            12
+G1                  14
+G2                  13
+G3                  13
+Name: 336, dtype: object
+---
+school            GP
+sex                F
+age               17
+address            U
+famsize          GT3
+Pstatus            T
+Medu               3
+Fedu               2
+Mjob           other
+Fjob           other
+reason          home
+guardian      mother
+traveltime         1
+studytime          2
+failures           0
+schoolsup         no
+famsup           yes
+paid             yes
+activities        no
+nursery          yes
+higher           yes
+internet         yes
+romantic         yes
+famrel             4
+freetime           3
+goout              2
+Dalc               2
+Walc               3
+health             2
+absences           0
+G1                 7
+G2                 8
+G3                 0
+Name: 337, dtype: object
+---
+school              GP
+sex                  M
+age                 18
+address              U
+famsize            GT3
+Pstatus              T
+Medu                 4
+Fedu                 4
+Mjob           teacher
+Fjob          services
+reason            home
+guardian        father
+traveltime           1
+studytime            2
+failures             1
+schoolsup           no
+famsup             yes
+paid                no
+activities         yes
+nursery            yes
+higher             yes
+internet           yes
+romantic            no
+famrel               4
+freetime             3
+goout                3
+Dalc                 2
+Walc                 2
+health               2
+absences             0
+G1                  10
+G2                  10
+G3                   0
+Name: 341, dtype: object
+---
+school              GP
+sex                  M
+age                 18
+address              U
+famsize            LE3
+Pstatus              T
+Medu                 3
+Fedu                 4
+Mjob          services
+Fjob             other
+reason            home
+guardian        mother
+traveltime           1
+studytime            2
+failures             0
+schoolsup           no
+famsup              no
+paid                no
+activities         yes
+nursery            yes
+higher             yes
+internet           yes
+romantic           yes
+famrel               4
+freetime             3
+goout                3
+Dalc                 1
+Walc                 3
+health               5
+absences            11
+G1                  16
+G2                  15
+G3                  15
+Name: 342, dtype: object
+---
+school             GP
+sex                 F
+age                17
+address             U
+famsize           GT3
+Pstatus             A
+Medu                2
+Fedu                2
+Mjob          at_home
+Fjob          at_home
+reason           home
+guardian       father
+traveltime          1
+studytime           2
+failures            1
+schoolsup          no
+famsup            yes
+paid               no
+activities         no
+nursery           yes
+higher            yes
+internet          yes
+romantic          yes
+famrel              3
+freetime            3
+goout               1
+Dalc                1
+Walc                2
+health              4
+absences            0
+G1                  9
+G2                  8
+G3                  0
+Name: 343, dtype: object
+---
+school             GP
+sex                 M
+age                18
+address             U
+famsize           GT3
+Pstatus             T
+Medu                4
+Fedu                3
+Mjob          teacher
+Fjob            other
+reason         course
+guardian       mother
+traveltime          1
+studytime           3
+failures            0
+schoolsup          no
+famsup            yes
+paid              yes
+activities         no
+nursery           yes
+higher            yes
+internet          yes
+romantic          yes
+famrel              5
+freetime            4
+goout               5
+Dalc                2
+Walc                3
+health              5
+absences            0
+G1                 10
+G2                 10
+G3                  9
+Name: 347, dtype: object
+---
+school              MS
+sex                  M
+age                 19
+address              R
+famsize            GT3
+Pstatus              T
+Medu                 1
+Fedu                 1
+Mjob             other
+Fjob          services
+reason            home
+guardian         other
+traveltime           3
+studytime            2
+failures             3
+schoolsup           no
+famsup              no
+paid                no
+activities          no
+nursery            yes
+higher             yes
+internet           yes
+romantic            no
+famrel               5
+freetime             4
+python : C:\Users\mouny\Downloads\Student Performance Statistical 
+Analysis\student_performance_analysis.py:74: ChainedAssignmentError: A value 
+is being set on a copy of a DataFrame or Series through chained assignment 
+using an inplace method.
+At line:1 char:1
++ python student_performance_analysis.py > student_performance_analysis ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\mouny\...inplace method. 
+   :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Such inplace method never works to update the original DataFrame or Series, 
+because the intermediate object on which we are setting values always behaves 
+as a copy (due to Copy-on-Write).
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 
+'df.method({col: value}, inplace=True)' instead, to perform the operation 
+inplace on the original object, or try to avoid an inplace operation using 
+'df[col] = df[col].method(value)'.
+
+See the documentation for a more detailed explanation: 
+https://pandas.pydata.org/pandas-docs/stable/user_guide/copy_on_write.html
+  df[col].fillna(mean_val, inplace=True)
+goout                4
+Dalc                 3
+Walc                 3
+health               2
+absences             8
+G1                   8
+G2                   7
+G3                   8
+Name: 350, dtype: object
+---
+school              MS
+sex                  M
+age                 18
+address              U
+famsize            LE3
+Pstatus              T
+Medu                 1
+Fedu                 3
+Mjob           at_home
+Fjob          services
+reason          course
+guardian        mother
+traveltime           1
+studytime            1
+failures             1
+schoolsup           no
+famsup              no
+paid                no
+activities          no
+nursery            yes
+higher              no
+internet           yes
+romantic           yes
+famrel               4
+freetime             3
+goout                3
+Dalc                 2
+Walc                 3
+health               3
+absences             7
+G1                   8
+G2                   7
+G3                   8
+Name: 352, dtype: object
+---
+school           MS
+sex               M
+age              19
+address           R
+famsize         GT3
+Pstatus           T
+Medu              1
+Fedu              1
+Mjob          other
+Fjob          other
+reason         home
+guardian      other
+traveltime        3
+studytime         1
+failures          1
+schoolsup        no
+famsup          yes
+paid             no
+activities       no
+nursery         yes
+higher          yes
+internet        yes
+romantic         no
+famrel            4
+freetime          4
+goout             4
+Dalc              3
+Walc              3
+health            5
+absences          4
+G1                8
+G2                8
+G3                8
+Name: 353, dtype: object
+---
+school              MS
+sex                  F
+age                 18
+address              U
+famsize            GT3
+Pstatus              T
+Medu                 3
+Fedu                 3
+Mjob          services
+Fjob          services
+reason          course
+guardian        father
+traveltime           1
+studytime            2
+failures             0
+schoolsup           no
+famsup             yes
+paid                no
+activities          no
+nursery            yes
+higher             yes
+internet            no
+romantic           yes
+famrel               5
+freetime             3
+goout                4
+Dalc                 1
+Walc                 1
+health               5
+absences             0
+G1                  10
+G2                   9
+G3                   9
+Name: 355, dtype: object
+---
+school                MS
+sex                    F
+age                   17
+address                R
+famsize              GT3
+Pstatus                T
+Medu                   1
+Fedu                   1
+Mjob               other
+Fjob            services
+reason        reputation
+guardian          mother
+traveltime             3
+studytime              1
+failures               1
+schoolsup             no
+famsup               yes
+paid                 yes
+activities            no
+nursery              yes
+higher               yes
+internet             yes
+romantic             yes
+famrel                 5
+freetime               2
+goout                  1
+Dalc                   1
+Walc                   2
+health                 1
+absences               0
+G1                     7
+G2                     6
+G3                     0
+Name: 367, dtype: object
+---
+school              MS
+sex                  F
+age                 19
+address              U
+famsize            LE3
+Pstatus              T
+Medu                 3
+Fedu                 2
+Mjob          services
+Fjob          services
+reason            home
+guardian         other
+traveltime           2
+studytime            2
+failures             2
+schoolsup           no
+famsup              no
+paid                no
+activities         yes
+nursery            yes
+higher             yes
+internet            no
+romantic           yes
+famrel               3
+freetime             2
+goout                2
+Dalc                 1
+Walc                 1
+health               3
+absences             4
+G1                   7
+G2                   7
+G3                   9
+Name: 370, dtype: object
+---
+school            MS
+sex                F
+age               17
+address            R
+famsize          GT3
+Pstatus            T
+Medu               1
+Fedu               2
+Mjob           other
+Fjob           other
+reason        course
+guardian      mother
+traveltime         1
+studytime          1
+failures           0
+schoolsup         no
+famsup            no
+paid              no
+activities       yes
+nursery          yes
+higher           yes
+internet         yes
+romantic          no
+famrel             3
+freetime           5
+goout              5
+Dalc               1
+Walc               3
+health             1
+absences          14
+G1                 6
+G2                 5
+G3                 5
+Name: 373, dtype: object
+---
+school                MS
+sex                    F
+age                   17
+address                R
+famsize              GT3
+Pstatus                T
+Medu                   3
+Fedu                   1
+Mjob             at_home
+Fjob               other
+reason        reputation
+guardian          mother
+traveltime             1
+studytime              2
+failures               0
+schoolsup             no
+famsup               yes
+paid                 yes
+activities           yes
+nursery               no
+higher               yes
+internet             yes
+romantic              no
+famrel                 4
+freetime               5
+goout                  4
+Dalc                   2
+Walc                   3
+health                 1
+absences              17
+G1                    10
+G2                    10
+G3                    10
+Name: 379, dtype: object
+---
+school            MS
+sex                M
+age               18
+address            R
+famsize          GT3
+Pstatus            T
+Medu               2
+Fedu               1
+Mjob           other
+Fjob           other
+reason         other
+guardian      mother
+traveltime         2
+studytime          1
+failures           0
+schoolsup         no
+famsup            no
+paid              no
+activities       yes
+nursery           no
+higher           yes
+internet         yes
+romantic         yes
+famrel             4
+freetime           4
+goout              3
+Dalc               1
+Walc               3
+health             5
+absences           5
+G1                 7
+G2                 6
+G3                 7
+Name: 381, dtype: object
+---
+school              MS
+sex                  M
+age                 19
+address              R
+famsize            GT3
+Pstatus              T
+Medu                 1
+Fedu                 1
+Mjob             other
+Fjob          services
+reason           other
+guardian        mother
+traveltime           2
+studytime            1
+failures             1
+schoolsup           no
+famsup              no
+paid                no
+activities          no
+nursery            yes
+higher             yes
+internet            no
+romantic            no
+famrel               4
+freetime             3
+goout                2
+Dalc                 1
+Walc                 3
+health               5
+absences             0
+G1                   6
+G2                   5
+G3                   0
+Name: 383, dtype: object
+---
+school            MS
+sex                M
+age               18
+address            R
+famsize          GT3
+Pstatus            T
+Medu               4
+Fedu               2
+Mjob           other
+Fjob           other
+reason          home
+guardian      father
+traveltime         2
+studytime          1
+failures           1
+schoolsup         no
+famsup            no
+paid             yes
+activities        no
+nursery          yes
+higher           yes
+internet          no
+romantic          no
+famrel             5
+freetime           4
+goout              3
+Dalc               4
+Walc               3
+health             3
+absences          14
+G1                 6
+G2                 5
+G3                 5
+Name: 384, dtype: object
+---
+school                MS
+sex                    F
+age                   18
+address                R
+famsize              GT3
+Pstatus                T
+Medu                   4
+Fedu                   4
+Mjob             teacher
+Fjob             at_home
+reason        reputation
+guardian          mother
+traveltime             3
+studytime              1
+failures               0
+schoolsup             no
+famsup               yes
+paid                 yes
+activities           yes
+nursery              yes
+higher               yes
+internet             yes
+romantic             yes
+famrel                 4
+freetime               4
+goout                  3
+Dalc                   2
+Walc                   2
+health                 5
+absences               7
+G1                     6
+G2                     5
+G3                     6
+Name: 386, dtype: object
+---
+school              MS
+sex                  F
+age                 19
+address              R
+famsize            GT3
+Pstatus              T
+Medu                 2
+Fedu                 3
+Mjob          services
+Fjob             other
+reason          course
+guardian        mother
+traveltime           1
+studytime            3
+failures             1
+schoolsup           no
+famsup              no
+paid                no
+activities         yes
+nursery             no
+higher             yes
+internet           yes
+romantic            no
+famrel               5
+freetime             4
+goout                2
+Dalc                 1
+Walc                 2
+health               5
+absences             0
+G1                   7
+G2                   5
+G3                   0
+Name: 387, dtype: object
+---
+school              MS
+sex                  F
+age                 18
+address              U
+famsize            LE3
+Pstatus              T
+Medu                 3
+Fedu                 1
+Mjob           teacher
+Fjob          services
+reason          course
+guardian        mother
+traveltime           1
+studytime            2
+failures             0
+schoolsup           no
+famsup             yes
+paid               yes
+activities          no
+nursery            yes
+higher             yes
+internet           yes
+romantic            no
+famrel               4
+freetime             3
+goout                4
+Dalc                 1
+Walc                 1
+health               1
+absences             0
+G1                   7
+G2                   9
+G3                   8
+Name: 388, dtype: object
+---
+school            MS
+sex                F
+age               18
+address            U
+famsize          GT3
+Pstatus            T
+Medu               1
+Fedu               1
+Mjob           other
+Fjob           other
+reason        course
+guardian      mother
+traveltime         2
+studytime          2
+failures           1
+schoolsup         no
+famsup            no
+paid              no
+activities       yes
+nursery          yes
+higher           yes
+internet          no
+romantic          no
+famrel             1
+freetime           1
+goout              1
+Dalc               1
+Walc               1
+health             5
+absences           0
+G1                 6
+G2                 5
+G3                 0
+Name: 389, dtype: object
+---
+school              MS
+sex                  M
+age                 20
+address              U
+famsize            LE3
+Pstatus              A
+Medu                 2
+Fedu                 2
+Mjob          services
+Fjob          services
+reason          course
+guardian         other
+traveltime           1
+studytime            2
+failures             2
+schoolsup           no
+famsup             yes
+paid               yes
+activities          no
+nursery            yes
+higher             yes
+internet            no
+romantic            no
+famrel               5
+freetime             5
+goout                4
+Dalc                 4
+Walc                 5
+health               4
+absences            11
+G1                   9
+G2                   9
+G3                   9
+Name: 390, dtype: object
+---
+school            MS
+sex                M
+age               21
+address            R
+famsize          GT3
+Pstatus            T
+Medu               1
+Fedu               1
+Mjob           other
+Fjob           other
+reason        course
+guardian       other
+traveltime         1
+studytime          1
+failures           3
+schoolsup         no
+famsup            no
+paid              no
+activities        no
+nursery           no
+higher           yes
+internet          no
+romantic          no
+famrel             5
+freetime           5
+goout              3
+Dalc               3
+Walc               3
+health             3
+absences           3
+G1                10
+G2                 8
+G3                 7
+Name: 392, dtype: object
+---
+school             MS
+sex                 M
+age                19
+address             U
+famsize           LE3
+Pstatus             T
+Medu                1
+Fedu                1
+Mjob            other
+Fjob          at_home
+reason         course
+guardian       father
+traveltime          1
+studytime           1
+failures            0
+schoolsup          no
+famsup             no
+paid               no
+activities         no
+nursery           yes
+higher            yes
+internet          yes
+romantic           no
+famrel              3
+freetime            2
+goout               3
+Dalc                3
+Walc                3
+health              5
+absences            5
+G1                  8
+G2                  9
+G3                  9
+Name: 394, dtype: object
+---
+
+=== Missing Values Check ===
+G3 has 0 missing values.
+studytime has 0 missing values.
+absences has 0 missing values.
+
+=== Handling Missing Values ===
+Filled missing values in G3 with mean: 10.415189873417722
+Filled missing values in studytime with mean: 2.0354430379746837
+Filled missing values in absences with mean: 5.708860759493671
+
+=== Creating New Columns ===
+Created StudyEfficiency column.
+Created GradeImprovement column.
+Created FamilySupportScore column.
+
+=== Parental Education Level ===
+Created EducationLevel column.
+Average G3 for Low Education Level: 9.301282051282051
+Average G3 for Medium Education Level: 10.91891891891892
+Average G3 for High Education Level: 11.3359375
+
+=== Grade Distribution ===
+Fail (<10): 130
+Pass (10-15): 225
+Good (16-20): 40
+
+=== Group by School ===
+GP StudyEfficiency (using map): [3.0, 3.0, 5.0, 5.0, 5.0]...
+MS StudyEfficiency (using map): [13.0, 4.0, 6.5, 8.0, 8.0]...
+Average StudyEfficiency for GP (manual): 6.049188156638013
+Average StudyEfficiency for MS (manual): 5.952898550724639
+
+=== Statistics Calculation ===
+
+studytime:
+Manual Mean: 2.0354430379746837
+Manual Median: 2
+Manual Mode: 2
+Manual Min: 1
+Manual Max: 4
+Pandas Mean: 2.0354430379746837
+Pandas Median: 2.0
+Pandas Mode: 2
+Pandas Min: 1
+Pandas Max: 4
+
+absences:
+Manual Mean: 5.708860759493671
+Manual Median: 4
+Manual Mode: 0
+Manual Min: 0
+Manual Max: 75
+Pandas Mean: 5.708860759493671
+Pandas Median: 4.0
+Pandas Mode: 0
+Pandas Min: 0
+Pandas Max: 75
+
+G1:
+Manual Mean: 10.90886075949367
+Manual Median: 11
+Manual Mode: 10
+Manual Min: 3
+Manual Max: 19
+Pandas Mean: 10.90886075949367
+Pandas Median: 11.0
+Pandas Mode: 10
+Pandas Min: 3
+Pandas Max: 19
+
+G2:
+Manual Mean: 10.713924050632912
+Manual Median: 11
+Manual Mode: 9
+Manual Min: 0
+Manual Max: 19
+Pandas Mean: 10.713924050632912
+Pandas Median: 11.0
+Pandas Mode: 9
+Pandas Min: 0
+Pandas Max: 19
+
+G3:
+Manual Mean: 10.415189873417722
+Manual Median: 11
+Manual Mode: 10
+Manual Min: 0
+Manual Max: 20
+Pandas Mean: 10.415189873417722
+Pandas Median: 11.0
+Pandas Mode: 10
+Pandas Min: 0
+Pandas Max: 20
+
+StudyEfficiency:
+Manual Mean: 6.037974683544305
+Manual Median: 5.0
+Manual Mode: 5.0
+Manual Min: 0.0
+Manual Max: 19.0
+Pandas Mean: 6.037974683544304
+Pandas Median: 5.0
+Pandas Mode: 5.0
+Pandas Min: 0.0
+Pandas Max: 19.0
+
+=== Grouped Statistics ===
+
+Group ('GP', 'F', 'High'):
+studytime Mean: 2.2037037037037037
+absences Mean: 6.314814814814815
+G1 Mean: 11.148148148148149
+G2 Mean: 10.88888888888889
+G3 Mean: 10.796296296296296
+StudyEfficiency Mean: 5.898148148148148
+
+Group ('GP', 'F', 'Low'):
+studytime Mean: 2.3157894736842106
+absences Mean: 5.2368421052631575
+G1 Mean: 9.947368421052632
+G2 Mean: 9.736842105263158
+G3 Mean: 8.868421052631579
+StudyEfficiency Mean: 4.442982456140351
+
+Group ('GP', 'F', 'Medium'):
+studytime Mean: 2.3773584905660377
+absences Mean: 8.981132075471699
+G1 Mean: 10.90566037735849
+G2 Mean: 10.849056603773585
+G3 Mean: 10.716981132075471
+StudyEfficiency Mean: 4.800314465408805
+
+Group ('GP', 'M', 'High'):
+studytime Mean: 1.876923076923077
+absences Mean: 5.538461538461538
+G1 Mean: 12.138461538461538
+G2 Mean: 11.938461538461539
+G3 Mean: 11.63076923076923
+StudyEfficiency Mean: 7.275641025641025
+
+Group ('GP', 'M', 'Low'):
+studytime Mean: 1.7894736842105263
+absences Mean: 4.175438596491228
+G1 Mean: 10.596491228070175
+G2 Mean: 10.403508771929825
+G3 Mean: 10.157894736842104
+StudyEfficiency Mean: 6.605263157894737
+
+Group ('GP', 'M', 'Medium'):
+studytime Mean: 1.7045454545454546
+absences Mean: 6.113636363636363
+G1 Mean: 11.113636363636363
+G2 Mean: 11.159090909090908
+G3 Mean: 11.386363636363637
+StudyEfficiency Mean: 7.981060606060606
+
+Group ('MS', 'M', 'Medium'):
+studytime Mean: 1.4
+absences Mean: 5.6
+G1 Mean: 10.4
+G2 Mean: 10.8
+G3 Mean: 10.2
+StudyEfficiency Mean: 7.9
+
+Group ('MS', 'M', 'Low'):
+studytime Mean: 1.3076923076923077
+absences Mean: 4.538461538461538
+G1 Mean: 9.615384615384615
+G2 Mean: 9.153846153846153
+G3 Mean: 8.923076923076923
+StudyEfficiency Mean: 7.423076923076923
+
+Group ('MS', 'M', 'High'):
+studytime Mean: 2.3333333333333335
+absences Mean: 2.6666666666666665
+G1 Mean: 13.666666666666666
+G2 Mean: 12.666666666666666
+G3 Mean: 12.666666666666666
+StudyEfficiency Mean: 5.611111111111111
+
+Group ('MS', 'F', 'Medium'):
+studytime Mean: 2.111111111111111
+absences Mean: 1.1111111111111112
+G1 Mean: 11.222222222222221
+G2 Mean: 10.666666666666666
+G3 Mean: 10.222222222222221
+StudyEfficiency Mean: 5.388888888888889
+
+Group ('MS', 'F', 'High'):
+studytime Mean: 2.0
+absences Mean: 4.166666666666667
+G1 Mean: 12.5
+G2 Mean: 12.0
+G3 Mean: 12.333333333333334
+StudyEfficiency Mean: 6.138888888888888
+
+Group ('MS', 'F', 'Low'):
+studytime Mean: 2.2
+absences Mean: 4.3
+G1 Mean: 9.7
+G2 Mean: 9.0
+G3 Mean: 8.2
+StudyEfficiency Mean: 3.5666666666666664
+
+=== Generating Final Report ===
+Report saved to 'student_performance_analysis_report.txt'.
